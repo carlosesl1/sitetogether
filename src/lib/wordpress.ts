@@ -114,6 +114,14 @@ export async function getPostBySlug(slug: string): Promise<WPPost | null> {
  * every post at build time.
  */
 export async function getAllPostSlugs(): Promise<string[]> {
+  // Every cached post gets a page, not only the newest 100 that getAllPosts()
+  // returns: older posts are still linked from the sitemap and must be rebuilt
+  // with each deploy, or their stale HTML stays on the server.
+  const cachedPosts = await getCachedPosts();
+  if (cachedPosts?.length) {
+    return cachedPosts.map((p) => p.slug);
+  }
+
   const posts = await getAllPosts();
   return posts.map((p) => p.slug);
 }
