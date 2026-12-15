@@ -24,7 +24,7 @@ jobs:
     name: Build and deploy
     runs-on: ubuntu-latest
     environment: hostinger
-    timeout-minutes: 40
+    timeout-minutes: 70
     env:
       HOSTINGER_FTP_PROTOCOL: ftp
       HOSTINGER_FTP_PORT: 21
@@ -252,7 +252,7 @@ jobs:
             : >"$deploy_log"
             echo "Hostinger deploy attempt ${attempt}/${deploy_attempts}."
             set +e
-            timeout 10m lftp -u "$HOSTINGER_FTP_USERNAME","$HOSTINGER_FTP_PASSWORD" "$lftp_url" -e "$lftp_settings"$'\n'"cd $remote_dir"$'\n'"pwd"$'\n'"cls -1 wp-admin"$'\n'"cls -1 wp-content"$'\n'"cls -1 wp-includes"$'\n'"$mirror_command"$'\n'"$contact_plugin_upload_command"$'\n'"bye" >"$deploy_log" 2>&1
+            timeout 25m lftp -u "$HOSTINGER_FTP_USERNAME","$HOSTINGER_FTP_PASSWORD" "$lftp_url" -e "$lftp_settings"$'\n'"cd $remote_dir"$'\n'"pwd"$'\n'"cls -1 wp-admin"$'\n'"cls -1 wp-content"$'\n'"cls -1 wp-includes"$'\n'"$mirror_command"$'\n'"$contact_plugin_upload_command"$'\n'"bye" >"$deploy_log" 2>&1
             deploy_status=$?
             set -e
 
