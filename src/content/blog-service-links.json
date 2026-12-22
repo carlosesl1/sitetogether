@@ -3,42 +3,122 @@
     "consultoria": {
       "href": "/servicos/consultoria-adequacao",
       "support": "Diagnóstico inicial de 30 minutos, gratuito e sem compromisso.",
-      "button": "Conhecer a consultoria"
+      "button": "Conhecer a consultoria",
+      "box": {
+        "label": "Adequação à LGPD",
+        "title": "Como a TOGETHER faz",
+        "accent": "a adequação à LGPD",
+        "items": [
+          "Mapa de onde estão os dados e os riscos",
+          "Plano de ação com prioridades e responsáveis",
+          "Documentos, contratos e treinamento da equipe"
+        ]
+      }
     },
     "dpo": {
       "href": "/servicos/dpo-as-a-service",
       "support": "Diagnóstico inicial de 30 minutos, gratuito e sem compromisso.",
-      "button": "Conhecer o DPO as a Service"
+      "button": "Conhecer o DPO as a Service",
+      "box": {
+        "label": "DPO as a Service",
+        "title": "O que a TOGETHER faz",
+        "accent": "no DPO as a Service",
+        "items": [
+          "Organiza o canal de privacidade e acompanha os pedidos",
+          "Mantém políticas e registros atualizados",
+          "Avalia fornecedores e ajuda a responder auditorias"
+        ]
+      }
     },
     "treinamentos": {
       "href": "/servicos/mentoria-e-cultura",
       "support": "Conteúdo, formato e agenda pensados para o seu time.",
-      "button": "Ver os treinamentos"
+      "button": "Ver os treinamentos",
+      "box": {
+        "label": "Treinamentos",
+        "title": "Treinamentos de LGPD",
+        "accent": "para cada equipe",
+        "items": [
+          "Treinamentos gerais ou por departamento",
+          "Mentoria para quem já cuida da privacidade",
+          "Formação de pessoas de referência em cada área"
+        ]
+      }
     },
     "eca-digital": {
       "href": "/eca-digital",
       "support": "Entenda se a sua empresa está no escopo antes de adequar.",
-      "button": "Ver a adequação ao ECA Digital"
+      "button": "Ver a adequação ao ECA Digital",
+      "box": {
+        "label": "ECA Digital",
+        "title": "Como a TOGETHER conduz",
+        "accent": "a adequação ao ECA Digital",
+        "items": [
+          "Diagnóstico para saber se a lei vale para a sua empresa",
+          "Riscos e plano de ação em ordem de prioridade",
+          "Revisão de produto, dados e marketing"
+        ]
+      }
     },
     "saas": {
       "href": "/solucoes/privacidade-saas",
       "support": "A privacidade aplicada no produto, nos contratos e nos fornecedores.",
-      "button": "Ver a solução para SaaS"
+      "button": "Ver a solução para SaaS",
+      "box": {
+        "label": "LGPD para SaaS",
+        "title": "Como a TOGETHER adequa",
+        "accent": "o seu SaaS à LGPD",
+        "items": [
+          "Escolhe por onde começar: release, integração ou contrato",
+          "Identifica quais dados são usados e quem tem acesso",
+          "Registra as regras que o time vai seguir no dia a dia"
+        ]
+      }
     },
     "escolas": {
       "href": "/solucoes/privacidade-escolas-particulares",
       "support": "Apoio para organizar a privacidade e orientar a equipe.",
-      "button": "Ver a solução para escolas"
+      "button": "Ver a solução para escolas",
+      "box": {
+        "label": "LGPD para escolas",
+        "title": "LGPD na escola,",
+        "accent": "sem complicar a rotina",
+        "items": [
+          "Mapa dos dados de alunos e responsáveis",
+          "Instruções simples para secretaria, professores e gestores",
+          "Adequação, DPO ou treinamento, só o que precisar"
+        ]
+      }
     },
     "ensino-superior": {
       "href": "/solucoes/privacidade-ensino-superior",
       "support": "Apoio em documentos, contratos, processos e treinamento.",
-      "button": "Ver a solução para ensino superior"
+      "button": "Ver a solução para ensino superior",
+      "box": {
+        "label": "LGPD para ensino superior",
+        "title": "Como a TOGETHER organiza",
+        "accent": "a LGPD na sua instituição",
+        "items": [
+          "Avalia o que já foi feito",
+          "Identifica o que ainda precisa de atenção",
+          "Organiza ações, responsáveis e prazos"
+        ]
+      }
     },
     "rodovias": {
       "href": "/solucoes/privacidade-gestao-de-rodovias",
       "support": "Jurídico, tecnologia e operação trabalhando juntos.",
-      "button": "Ver a solução para rodovias"
+      "button": "Ver a solução para rodovias",
+      "box": {
+        "label": "LGPD para rodovias",
+        "title": "Como a TOGETHER cuida",
+        "accent": "dos dados da sua rodovia",
+        "items": [
+          "Pedágio: uso de placas, imagens e registros de passagem",
+          "Centro de controle: quem acessa as imagens",
+          "Fornecedores: acessos e obrigações de cada um"
+        ]
+      }
     }
   },
   "articles": {

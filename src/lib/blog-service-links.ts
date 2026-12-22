@@ -16,7 +16,13 @@ type LinkRule = {
   section: string;
 };
 
-type Destination = { href: string; support: string; button: string };
+type Destination = {
+  href: string;
+  support: string;
+  button: string;
+  /** Box shown in the middle of the article. */
+  box: { label: string; title: string; accent: string; items: string[] };
+};
 type Article = { destination: string; question: string; link?: LinkRule };
 
 const destinations = serviceLinks.destinations as Record<string, Destination>;
@@ -86,7 +92,8 @@ function sectionEnd(html: string, section: string) {
 export function getServiceCta(slug: string) {
   const article = articles[slug];
   if (!article) return DEFAULT_CTA;
-  return { question: article.question, ...destinations[article.destination] };
+  const { support, button, href } = destinations[article.destination];
+  return { question: article.question, support, button, href };
 }
 
 /**
@@ -110,4 +117,54 @@ export function applyServiceLink(html: string, slug: string) {
   if (position < 0) return html;
   const sentence = rule.text.replace(rule.anchor, () => linkTo(href, rule.anchor));
   return `${html.slice(0, position)}\n<p>${sentence}</p>${html.slice(position)}`;
+}
+
+const ARROW =
+  '<svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
+
+/** Closing sections and lists of links: the box never opens one of them. */
+const CLOSING_SECTION = /^(perguntas frequentes|faq|fontes|refer[êe]ncias|conclus[ãa]o|pr[óo]ximos passos|checklist)|TOGETHER/i;
+
+/**
+ * Finds the section break closest to the middle of the text. Falls back to an
+ * h3 when no h2 is near the middle. Short articles have no break and get none.
+ */
+function middleBreak(html: string) {
+  const total = plainText(html).length;
+  const breaks = [...html.matchAll(/<(h2|h3)\b[^>]*>[\s\S]*?<\/\1>/gi)]
+    .map((heading) => ({
+      index: heading.index,
+      level: heading[1].toLowerCase(),
+      text: plainText(heading[0]),
+      distance: Math.abs(plainText(html.slice(0, heading.index)).length / total - 0.45),
+    }))
+    .filter((heading) => heading.text && !CLOSING_SECTION.test(heading.text));
+
+  for (const level of ["h2", "h3"]) {
+    const [closest] = breaks
+      .filter((heading) => heading.level === level && heading.distance <= 0.15)
+      .sort((a, b) => a.distance - b.distance);
+    if (closest) return closest.index;
+  }
+  return -1;
+}
+
+/** Adds the TOGETHER box to the middle of the article, between two sections. */
+export function insertServiceBox(html: string, slug: string) {
+  const article = articles[slug];
+  if (!article) return html;
+
+  const position = middleBreak(html);
+  if (position < 0) return html;
+
+  const { href, button, box } = destinations[article.destination];
+  const items = box.items.map((item) => `<li>${item}</li>`).join("");
+  const aside =
+    `<aside class="blog-service-box not-prose" aria-label="Serviço da TOGETHER">` +
+    `<p class="blog-service-box-label">${box.label}</p>` +
+    `<p class="blog-service-box-title">${box.title} <em>${box.accent}</em></p>` +
+    `<ul>${items}</ul>` +
+    `<a href="${href}" data-blog-service-box class="blog-service-box-button"><span>${button}</span>${ARROW}</a>` +
+    `</aside>\n`;
+  return html.slice(0, position) + aside + html.slice(position);
 }

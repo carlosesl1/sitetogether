@@ -5,7 +5,7 @@ import { PostContent } from "@/components/blog/post-content";
 import { BlogCard } from "@/components/blog/blog-card";
 import { ArticleToc } from "@/components/blog/article-toc";
 import { toBlogListPost } from "@/lib/blog-list-post";
-import { applyServiceLink, getServiceCta } from "@/lib/blog-service-links";
+import { applyServiceLink, getServiceCta, insertServiceBox } from "@/lib/blog-service-links";
 import { getAllPosts, getAllPostSlugs, getPostBySlug } from "@/lib/wordpress";
 import type { Metadata } from "next";
 import Image from "next/image";
@@ -136,7 +136,7 @@ export default async function PostPage({ params }: PostPageProps) {
   }
 
   const { headings, contentWithIds } = processContentForToC(
-    applyServiceLink(post.content.rendered, post.slug),
+    insertServiceBox(applyServiceLink(post.content.rendered, post.slug), post.slug),
   );
   const cta = getServiceCta(post.slug);
 
