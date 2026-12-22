@@ -1,0 +1,77 @@
+import assert from "node:assert/strict";
+import { existsSync, readFileSync } from "node:fs";
+import vm from "node:vm";
+import test from "node:test";
+import ts from "typescript";
+
+const root = new URL("../", import.meta.url);
+const read = (path) => readFileSync(new URL(path, root), "utf8");
+const data = JSON.parse(read("src/content/blog-service-links.json"));
+
+function loadTs(source, require) {
+  const exports = {};
+  const { outputText } = ts.transpileModule(source, {
+    compilerOptions: { module: ts.ModuleKind.CommonJS, target: ts.ScriptTarget.ES2022, esModuleInterop: true },
+  });
+  vm.runInNewContext(outputText, { exports, require, URL });
+  return exports;
+}
+
+const load = (content = data) => loadTs(read("src/lib/blog-service-links.ts"), () => content);
+
+const sample = (link) => ({
+  destinations: { dpo: { href: "/servicos/dpo-as-a-service", support: "Apoio", button: "Conhecer" } },
+  articles: { artigo: { destination: "dpo", question: "Precisa?", link } },
+});
+
+test("every article points to a page that exists", () => {
+  for (const { href, support, button } of Object.values(data.destinations)) {
+    assert.ok(existsSync(new URL(`src/app${href}/page.tsx`, root)), href);
+    assert.ok(support && button);
+  }
+  for (const [slug, article] of Object.entries(data.articles)) {
+    assert.ok(data.destinations[article.destination], slug);
+    assert.ok(article.question.endsWith("?"), slug);
+    assert.ok(article.link.text.includes(article.link.anchor), slug);
+  }
+});
+
+test("articles outside the list keep the default call to action and text", () => {
+  const { getServiceCta, applyServiceLink } = load();
+  assert.equal(getServiceCta("fora-da-lista").href, "/contato");
+  assert.equal(getServiceCta("fora-da-lista").question, "Precisa de um DPO?");
+  assert.equal(applyServiceLink("<p>Texto</p>", "fora-da-lista"), "<p>Texto</p>");
+});
+
+test("wrap links the words once and never inside another link", () => {
+  const { applyServiceLink } = load(sample({ mode: "wrap", text: "Com DPO as a Service, a rotina segue.", anchor: "DPO as a Service", section: "Apoio" }));
+  const html = '<p>Outro DPO as a Service.</p><p><a href="/x">DPO as a Service</a>. Com <strong>DPO as a Service</strong>, a rotina&nbsp;segue.</p>';
+  const result = applyServiceLink(html, "artigo");
+  assert.equal(result.match(/data-blog-service-link/g).length, 1);
+  assert.match(result, /<a href="\/x">DPO as a Service<\/a>\. Com <strong><a href="\/servicos\/dpo-as-a-service"/);
+});
+
+test("append puts the sentence at the end of the section, before the signature", () => {
+  const { applyServiceLink } = load(sample({ mode: "append", text: "Conheça o DPO as a Service.", anchor: "DPO as a Service", section: "Apoio" }));
+  const html = "<h2>Apoio</h2><p>Um.</p><p>Dois.</p><p><small>Conteúdo da TOGETHER.</small></p><h2>Fontes</h2><p>Lei.</p>";
+  const result = applyServiceLink(html, "artigo");
+  assert.match(result, /<p>Dois\.<\/p>\n<p>Conheça o <a [^>]+>DPO as a Service<\/a>\.<\/p><p><small>/);
+});
+
+test("content is kept when the text changed in WordPress", () => {
+  for (const mode of ["wrap", "append"]) {
+    const { applyServiceLink } = load(sample({ mode, text: "Frase antiga com DPO.", anchor: "DPO", section: "Seção antiga" }));
+    assert.equal(applyServiceLink("<h2>Nova</h2><p>Outra frase.</p>", "artigo"), "<h2>Nova</h2><p>Outra frase.</p>");
+  }
+});
+
+test("site pages are not rewritten as blog articles", () => {
+  const page = read("src/app/blog/[slug]/page.tsx");
+  const start = page.indexOf("const SITE_PAGES");
+  const source = page.slice(start, page.indexOf("function processContentForToC"));
+  const { normalizePostLinks } = loadTs(`${source}\nexport { normalizePostLinks };`);
+  const href = (url) => normalizePostLinks(`<a href="${url}">x</a>`);
+  assert.equal(href("https://togetherprivacy.tech/contato"), '<a href="https://togetherprivacy.tech/contato">x</a>');
+  assert.equal(href("https://togetherprivacy.tech/eca-digital/"), '<a href="https://togetherprivacy.tech/eca-digital/">x</a>');
+  assert.equal(href("https://togetherprivacy.tech/artigo-antigo/"), '<a href="/blog/artigo-antigo">x</a>');
+});

@@ -5,6 +5,7 @@ import { PostContent } from "@/components/blog/post-content";
 import { BlogCard } from "@/components/blog/blog-card";
 import { ArticleToc } from "@/components/blog/article-toc";
 import { toBlogListPost } from "@/lib/blog-list-post";
+import { applyServiceLink, getServiceCta } from "@/lib/blog-service-links";
 import { getAllPosts, getAllPostSlugs, getPostBySlug } from "@/lib/wordpress";
 import type { Metadata } from "next";
 import Image from "next/image";
@@ -18,6 +19,10 @@ function stripHtml(value: string) {
   return value.replace(/<[^>]*>/g, " ").replace(/\s+/g, " ").trim();
 }
 
+// One-segment pages of the site. Any other one-segment URL is an old WordPress
+// permalink of an article, which now lives under /blog.
+const SITE_PAGES = new Set(["blog", "contato", "eca-digital"]);
+
 // Optional helper to extract H2 for the Table of Contents dynamically
 function normalizePostLinks(html: string) {
   return html.replace(/\shref=(["'])(.*?)\1/gi, (match, quote: string, rawHref: string) => {
@@ -30,7 +35,7 @@ function normalizePostLinks(html: string) {
       const url = new URL(fixedMalformedHref);
       if (url.hostname === "togetherprivacy.tech") {
         const segments = url.pathname.split("/").filter(Boolean);
-        if (segments.length === 1) {
+        if (segments.length === 1 && !SITE_PAGES.has(segments[0])) {
           return ` href=${quote}/blog/${segments[0]}${quote}`;
         }
       }
@@ -130,7 +135,10 @@ export default async function PostPage({ params }: PostPageProps) {
     notFound();
   }
 
-  const { headings, contentWithIds } = processContentForToC(post.content.rendered);
+  const { headings, contentWithIds } = processContentForToC(
+    applyServiceLink(post.content.rendered, post.slug),
+  );
+  const cta = getServiceCta(post.slug);
 
   const featuredImage = post._embedded?.['wp:featuredmedia']?.[0]?.source_url || "/placeholder-blog.jpg";
   const termArrays = post._embedded?.['wp:term'] || [];
@@ -262,10 +270,10 @@ export default async function PostPage({ params }: PostPageProps) {
 
                 <div className="p-1.5 bg-neutral-900 rounded-[32px]">
                   <div className="p-8 bg-neutral-900 rounded-[30.5px] text-white">
-                    <h4 className="text-xl font-bold mb-4">Precisa de um DPO?</h4>
-                    <p className="text-sm text-neutral-400 mb-6 font-medium">Garanta a conformidade da sua empresa hoje mesmo.</p>
-                    <Link href="/contato" data-blog-dpo-cta className="blog-dpo-cta-button">
-                      <span className="max-w-full">Falar com especialista</span>
+                    <h4 className="text-xl font-bold mb-4">{cta.question}</h4>
+                    <p className="text-sm text-neutral-400 mb-6 font-medium">{cta.support}</p>
+                    <Link href={cta.href} data-blog-dpo-cta className="blog-dpo-cta-button">
+                      <span className="max-w-full">{cta.button}</span>
                     </Link>
                   </div>
                 </div>

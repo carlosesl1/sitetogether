@@ -1,0 +1,486 @@
+{
+  "destinations": {
+    "consultoria": {
+      "href": "/servicos/consultoria-adequacao",
+      "support": "Diagnóstico inicial de 30 minutos, gratuito e sem compromisso.",
+      "button": "Conhecer a consultoria"
+    },
+    "dpo": {
+      "href": "/servicos/dpo-as-a-service",
+      "support": "Diagnóstico inicial de 30 minutos, gratuito e sem compromisso.",
+      "button": "Conhecer o DPO as a Service"
+    },
+    "treinamentos": {
+      "href": "/servicos/mentoria-e-cultura",
+      "support": "Conteúdo, formato e agenda pensados para o seu time.",
+      "button": "Ver os treinamentos"
+    },
+    "eca-digital": {
+      "href": "/eca-digital",
+      "support": "Entenda se a sua empresa está no escopo antes de adequar.",
+      "button": "Ver a adequação ao ECA Digital"
+    },
+    "saas": {
+      "href": "/solucoes/privacidade-saas",
+      "support": "A privacidade aplicada no produto, nos contratos e nos fornecedores.",
+      "button": "Ver a solução para SaaS"
+    },
+    "escolas": {
+      "href": "/solucoes/privacidade-escolas-particulares",
+      "support": "Apoio para organizar a privacidade e orientar a equipe.",
+      "button": "Ver a solução para escolas"
+    },
+    "ensino-superior": {
+      "href": "/solucoes/privacidade-ensino-superior",
+      "support": "Apoio em documentos, contratos, processos e treinamento.",
+      "button": "Ver a solução para ensino superior"
+    },
+    "rodovias": {
+      "href": "/solucoes/privacidade-gestao-de-rodovias",
+      "support": "Jurídico, tecnologia e operação trabalhando juntos.",
+      "button": "Ver a solução para rodovias"
+    }
+  },
+  "articles": {
+    "contrato-de-tratamento-de-dados": {
+      "destination": "consultoria",
+      "question": "Precisa revisar os contratos com fornecedores?",
+      "link": {
+        "mode": "wrap",
+        "text": "A consultoria em LGPD ajuda a mapear tratamentos, conferir papéis, identificar lacunas contratuais e organizar as evidências necessárias à negociação.",
+        "anchor": "consultoria em LGPD",
+        "section": "Como a TOGETHER pode apoiar a revisão"
+      }
+    },
+    "lgpd-para-escritorios-de-advocacia": {
+      "destination": "consultoria",
+      "question": "Quer organizar a LGPD no seu escritório?",
+      "link": {
+        "mode": "wrap",
+        "text": "A consultoria em LGPD pode mapear operações, revisar transparência e contratos, definir retenção, avaliar fornecedores, desenhar controles de acesso e preparar resposta a incidentes com entregas proporcionais ao porte e às áreas de atuação.",
+        "anchor": "consultoria em LGPD",
+        "section": "Como a TOGETHER pode apoiar"
+      }
+    },
+    "data-mapping-adequacao-lgpd": {
+      "destination": "consultoria",
+      "question": "Quer saber onde estão os dados da sua empresa?",
+      "link": {
+        "mode": "wrap",
+        "text": "A consultoria em LGPD conecta esse diagnóstico às decisões de adequação.",
+        "anchor": "consultoria em LGPD",
+        "section": "Como a TOGETHER pode ajudar sua empresa a começar?"
+      }
+    },
+    "iso-27701": {
+      "destination": "consultoria",
+      "question": "Quer preparar a empresa para a ISO 27701?",
+      "link": {
+        "mode": "wrap",
+        "text": "A consultoria em LGPD da TOGETHER pode apoiar mapeamento de tratamentos, revisão de fornecedores, organização de responsabilidades e priorização de lacunas, respeitando os limites do projeto e a necessidade de análise especializada.",
+        "anchor": "consultoria em LGPD",
+        "section": "Como a TOGETHER pode apoiar a preparação"
+      }
+    },
+    "lgpd-para-pequenas-empresas": {
+      "destination": "consultoria",
+      "question": "Quer adequar sua empresa sem complicar a rotina?",
+      "link": {
+        "mode": "wrap",
+        "text": "A consultoria em LGPD pode apoiar o diagnóstico de enquadramento, o mapeamento de dados, a revisão de fornecedores e a definição de prioridades documentadas.",
+        "anchor": "consultoria em LGPD",
+        "section": "Como a TOGETHER pode apoiar o pequeno negócio"
+      }
+    },
+    "plano-de-adequacao-a-lgpd": {
+      "destination": "consultoria",
+      "question": "Quer um plano de adequação com etapas e responsáveis?",
+      "link": {
+        "mode": "wrap",
+        "text": "A consultoria em LGPD ajuda a classificar riscos, decompor recomendações em entregas, definir critérios de aceite, revisar documentos e contratos e conectar jurídico, tecnologia, segurança e áreas de negócio.",
+        "anchor": "consultoria em LGPD",
+        "section": "Como a TOGETHER pode apoiar"
+      }
+    },
+    "ripd-lgpd-template-europeu-dpia": {
+      "destination": "consultoria",
+      "question": "Precisa fazer um relatório de impacto?",
+      "link": {
+        "mode": "append",
+        "text": "A TOGETHER elabora o relatório de impacto, quando ele se aplica, na consultoria de adequação à LGPD.",
+        "anchor": "consultoria de adequação à LGPD",
+        "section": "Como a TOGETHER pode apoiar"
+      }
+    },
+    "ropa-como-instrumento-de-diagnostico-e-prevencao-de-riscos-de-privacidade": {
+      "destination": "consultoria",
+      "question": "Precisa montar o registro das atividades com dados?",
+      "link": {
+        "mode": "append",
+        "text": "A TOGETHER monta o inventário de dados (ROPA) na primeira etapa da consultoria de adequação à LGPD.",
+        "anchor": "consultoria de adequação à LGPD",
+        "section": "Último parágrafo"
+      }
+    },
+    "politica-privacidade-fiscalizacao-transparencia-lgpd": {
+      "destination": "consultoria",
+      "question": "Sua política de privacidade mostra o que a empresa faz?",
+      "link": {
+        "mode": "append",
+        "text": "A TOGETHER alinha o que está escrito ao que as equipes fazem na consultoria de adequação à LGPD.",
+        "anchor": "consultoria de adequação à LGPD",
+        "section": "Como a TOGETHER pode apoiar"
+      }
+    },
+    "anpd-encarregado-dpo-canal-titulares-lgpd": {
+      "destination": "dpo",
+      "question": "Sua empresa já indicou um DPO?",
+      "link": {
+        "mode": "wrap",
+        "text": "Para empresas que ainda não têm estrutura, pode assumir a função de DPO as a Service dentro de um escopo flexível, alinhado ao porte, ao risco e à maturidade da organização.",
+        "anchor": "DPO as a Service",
+        "section": "Como a TOGETHER atua nesses casos"
+      }
+    },
+    "canal-lgpd-reclamacoes-direitos-titulares": {
+      "destination": "dpo",
+      "question": "Sua empresa responde bem a quem pede os próprios dados?",
+      "link": {
+        "mode": "wrap",
+        "text": "A TOGETHER apoia empresas na criação e operação de canais LGPD, com definição de fluxos, modelos de resposta, prazos, registro de evidências, integração entre áreas e atuação contínua do DPO as a Service.",
+        "anchor": "DPO as a Service",
+        "section": "Como a TOGETHER pode apoiar"
+      }
+    },
+    "dpo-as-a-service-guia-completo-para-empresas": {
+      "destination": "dpo",
+      "question": "Quer comparar um DPO interno com um terceirizado?",
+      "link": {
+        "mode": "wrap",
+        "text": "Esclarecer todas as suas dúvidas sobre DPO as a Service ou apoio ao DPO interno",
+        "anchor": "DPO as a Service",
+        "section": "Conheça os Serviços de DPO da TOGETHER"
+      }
+    },
+    "gestao-do-dpo-as-a-service": {
+      "destination": "dpo",
+      "question": "Quer um DPO com rotina e entregas claras?",
+      "link": {
+        "mode": "wrap",
+        "text": "A gestão do DPO as a Service funciona quando o encarregado recebe informação no momento certo, pode orientar com autonomia e encontra áreas capazes de executar.",
+        "anchor": "DPO as a Service",
+        "section": "Próximos passos"
+      }
+    },
+    "lgpd-na-pratica-como-garantir-os-direitos-dos-titulares-de-dados-de-forma-segura-e-eficiente": {
+      "destination": "dpo",
+      "question": "Precisa organizar os pedidos de titulares?",
+      "link": {
+        "mode": "append",
+        "text": "A TOGETHER organiza o canal e acompanha os pedidos com o DPO as a Service.",
+        "anchor": "DPO as a Service",
+        "section": "Último parágrafo"
+      }
+    },
+    "o-que-e-dpo": {
+      "destination": "dpo",
+      "question": "Sua empresa precisa de um DPO?",
+      "link": {
+        "mode": "wrap",
+        "text": "O DPO as a Service pode ser adequado quando a empresa precisa de atuação recorrente, mas não possui demanda ou estrutura para uma função interna dedicada.",
+        "anchor": "DPO as a Service",
+        "section": "Quando considerar DPO as a Service e consultoria em LGPD?"
+      }
+    },
+    "os-criterios-mais-importantes-para-considerar-no-momento-da-nomeacao-de-um-dpo": {
+      "destination": "dpo",
+      "question": "Está escolhendo o DPO da sua empresa?",
+      "link": {
+        "mode": "append",
+        "text": "A TOGETHER pode atuar como DPO externo ou apoiar o seu DPO interno. Conheça o DPO as a Service.",
+        "anchor": "DPO as a Service",
+        "section": "Último parágrafo"
+      }
+    },
+    "programa-de-governanca-em-privacidade": {
+      "destination": "dpo",
+      "question": "Quer manter a LGPD em dia depois do projeto?",
+      "link": {
+        "mode": "wrap",
+        "text": "Com DPO as a Service, a TOGETHER pode operar a agenda contínua, acompanhar canais, orientar projetos, revisar fornecedores, preparar reportes e manter o backlog de privacidade.",
+        "anchor": "DPO as a Service",
+        "section": "Como a TOGETHER pode apoiar"
+      }
+    },
+    "lgpd-para-prefeituras": {
+      "destination": "dpo",
+      "question": "Sua prefeitura já tem um DPO?",
+      "link": {
+        "mode": "wrap",
+        "text": "O apoio contínuo à proteção de dados, chamado DPO as a Service, é um serviço que acompanha esse trabalho.",
+        "anchor": "DPO as a Service",
+        "section": "Como a TOGETHER pode apoiar a prefeitura"
+      }
+    },
+    "treinamento-de-lgpd-para-funcionarios": {
+      "destination": "treinamentos",
+      "question": "Quer treinar sua equipe em LGPD?",
+      "link": {
+        "mode": "append",
+        "text": "Conheça os treinamentos de LGPD da TOGETHER, com trilhas para cada área.",
+        "anchor": "treinamentos de LGPD da TOGETHER",
+        "section": "Como a TOGETHER pode apoiar"
+      }
+    },
+    "eca-digital-adequacao-empresas": {
+      "destination": "eca-digital",
+      "question": "Quer saber se o ECA Digital vale para a sua empresa?",
+      "link": {
+        "mode": "append",
+        "text": "A TOGETHER avalia se a sua empresa está no escopo e organiza as medidas na adequação ao ECA Digital.",
+        "anchor": "adequação ao ECA Digital",
+        "section": "Como a TOGETHER pode apoiar"
+      }
+    },
+    "relatorio-de-transparencia-eca-digital": {
+      "destination": "eca-digital",
+      "question": "Precisa publicar o relatório de transparência?",
+      "link": {
+        "mode": "append",
+        "text": "A TOGETHER ajuda a reunir as informações e a organizar a rotina na adequação ao ECA Digital.",
+        "anchor": "adequação ao ECA Digital",
+        "section": "Como a TOGETHER pode apoiar"
+      }
+    },
+    "acesso-provavel-no-eca-digital": {
+      "destination": "eca-digital",
+      "question": "Crianças e adolescentes podem usar o seu aplicativo?",
+      "link": {
+        "mode": "append",
+        "text": "Em dúvida sobre o seu aplicativo? A TOGETHER ajuda a avaliar se o ECA Digital se aplica à sua empresa.",
+        "anchor": "avaliar se o ECA Digital se aplica à sua empresa",
+        "section": "Como a TOGETHER pode ajudar"
+      }
+    },
+    "brinquedos-com-inteligencia-artificial": {
+      "destination": "eca-digital",
+      "question": "Seu brinquedo conversa com crianças?",
+      "link": {
+        "mode": "append",
+        "text": "A TOGETHER avalia riscos e medidas para produtos usados por crianças na adequação ao ECA Digital.",
+        "anchor": "adequação ao ECA Digital",
+        "section": "Como a TOGETHER pode apoiar"
+      }
+    },
+    "como-o-eca-digital-muda-a-responsabilidade-de-plataformas-e-apps": {
+      "destination": "eca-digital",
+      "question": "Sua plataforma já se adaptou ao ECA Digital?",
+      "link": {
+        "mode": "append",
+        "text": "A TOGETHER transforma essas exigências em um plano para a sua plataforma na adequação ao ECA Digital.",
+        "anchor": "adequação ao ECA Digital",
+        "section": "Como a TOGETHER enxerga esse movimento"
+      }
+    },
+    "estimativa-facial-de-idade": {
+      "destination": "eca-digital",
+      "question": "Vai contratar uma verificação de idade?",
+      "link": {
+        "mode": "append",
+        "text": "Antes de contratar, entenda o que vale para a sua empresa com a adequação ao ECA Digital da TOGETHER.",
+        "anchor": "adequação ao ECA Digital",
+        "section": "Conclusão"
+      }
+    },
+    "publicidade-infantil-lgpd": {
+      "destination": "eca-digital",
+      "question": "Sua marca anuncia para crianças?",
+      "link": {
+        "mode": "append",
+        "text": "A TOGETHER ajuda a rever campanhas e produtos na adequação ao ECA Digital.",
+        "anchor": "adequação ao ECA Digital",
+        "section": "Como a TOGETHER pode apoiar"
+      }
+    },
+    "sinal-de-idade": {
+      "destination": "eca-digital",
+      "question": "Seu aplicativo sabe o que fazer quando a idade não bate?",
+      "link": {
+        "mode": "append",
+        "text": "Veja como a TOGETHER conduz a adequação ao ECA Digital, da análise do aplicativo às medidas de proteção.",
+        "anchor": "adequação ao ECA Digital",
+        "section": "Conclusão"
+      }
+    },
+    "anpd-verificacao-idade-online-eca-digital": {
+      "destination": "eca-digital",
+      "question": "Seu aplicativo precisa verificar a idade?",
+      "link": {
+        "mode": "append",
+        "text": "A TOGETHER ajuda a avaliar o que se aplica ao seu aplicativo na adequação ao ECA Digital.",
+        "anchor": "adequação ao ECA Digital",
+        "section": "Como a TOGETHER pode apoiar"
+      }
+    },
+    "caso-discord-protecao-por-design": {
+      "destination": "eca-digital",
+      "question": "Seu produto protege crianças desde o projeto?",
+      "link": {
+        "mode": "append",
+        "text": "Veja como a TOGETHER leva a proteção para o produto na adequação ao ECA Digital.",
+        "anchor": "adequação ao ECA Digital",
+        "section": "Como a TOGETHER pode apoiar a revisão"
+      }
+    },
+    "protecao-de-dados-de-criancas-anpd": {
+      "destination": "eca-digital",
+      "question": "Seu produto recebe dados de crianças e adolescentes?",
+      "link": {
+        "mode": "append",
+        "text": "Se crianças e adolescentes podem usar o seu produto, conheça a adequação ao ECA Digital da TOGETHER.",
+        "anchor": "adequação ao ECA Digital",
+        "section": "Como a TOGETHER pode apoiar essa revisão"
+      }
+    },
+    "privacidade-infantil-age-assurance-lgpd": {
+      "destination": "eca-digital",
+      "question": "Seu serviço confia só na idade que a pessoa informa?",
+      "link": {
+        "mode": "append",
+        "text": "Se crianças e adolescentes podem acessar o seu serviço, conheça a adequação ao ECA Digital da TOGETHER.",
+        "anchor": "adequação ao ECA Digital",
+        "section": "Como a TOGETHER pode apoiar"
+      }
+    },
+    "lgpd-para-saas-e-microsaas-cuidados-antes-de-lancar-app": {
+      "destination": "saas",
+      "question": "Quer lançar seu SaaS com a LGPD em ordem?",
+      "link": {
+        "mode": "append",
+        "text": "A TOGETHER acompanha o momento do seu produto na adequação à LGPD para SaaS.",
+        "anchor": "adequação à LGPD para SaaS",
+        "section": "Como a TOGETHER pode apoiar"
+      }
+    },
+    "sandbox-ia-anpd-privacidade-by-design": {
+      "destination": "saas",
+      "question": "Seu produto usa IA com dados pessoais?",
+      "link": {
+        "mode": "append",
+        "text": "Para levar esses cuidados ao seu produto, conheça a adequação à LGPD para SaaS da TOGETHER.",
+        "anchor": "adequação à LGPD para SaaS",
+        "section": "Como a TOGETHER ajuda em LGPD e inteligência artificial"
+      }
+    },
+    "ambiente-de-homologacao": {
+      "destination": "saas",
+      "question": "Seu time testa o sistema com dados reais de clientes?",
+      "link": {
+        "mode": "append",
+        "text": "Se o seu produto é um SaaS, veja como a TOGETHER leva a privacidade para o produto, os contratos e os fornecedores na adequação à LGPD para SaaS.",
+        "anchor": "adequação à LGPD para SaaS",
+        "section": "Conclusão"
+      }
+    },
+    "seguranca-de-apis": {
+      "destination": "saas",
+      "question": "Sua API entrega mais dados do que o cliente precisa?",
+      "link": {
+        "mode": "append",
+        "text": "A TOGETHER revisa produto, contratos e fornecedores na adequação à LGPD para SaaS.",
+        "anchor": "adequação à LGPD para SaaS",
+        "section": "Como a TOGETHER pode apoiar"
+      }
+    },
+    "session-replay": {
+      "destination": "saas",
+      "question": "Seu produto grava a tela dos usuários?",
+      "link": {
+        "mode": "append",
+        "text": "Se você oferece um SaaS, a TOGETHER ajuda a definir o que pode ser gravado na adequação à LGPD para SaaS.",
+        "anchor": "adequação à LGPD para SaaS",
+        "section": "Como a TOGETHER ajuda a organizar essa decisão"
+      }
+    },
+    "vazamento-fornecedor-edtech-dados-estudantes-retencao-lgpd": {
+      "destination": "escolas",
+      "question": "Sua escola avalia os aplicativos antes de contratar?",
+      "link": {
+        "mode": "append",
+        "text": "A TOGETHER ajuda a escola a mapear onde os dados são usados e a orientar a equipe. Conheça a solução de LGPD para escolas particulares.",
+        "anchor": "solução de LGPD para escolas particulares",
+        "section": "Conclusão: dados de estudantes exigem governança contínua"
+      }
+    },
+    "camera-na-sala-de-aula": {
+      "destination": "escolas",
+      "question": "Sua escola precisa decidir onde usar câmeras?",
+      "link": {
+        "mode": "append",
+        "text": "A TOGETHER ajuda a escola a organizar o uso de imagens e a orientar a equipe. Conheça a solução de LGPD para escolas particulares.",
+        "anchor": "solução de LGPD para escolas particulares",
+        "section": "Conclusão"
+      }
+    },
+    "lgpd-e-o-impacto-da-privacidade-de-dados-nas-instituicoes-de-ensino": {
+      "destination": "escolas",
+      "question": "Quer organizar a LGPD na sua escola?",
+      "link": {
+        "mode": "append",
+        "text": "A TOGETHER ajuda a organizar a privacidade e a orientar a equipe. Conheça a solução de LGPD para escolas particulares.",
+        "anchor": "solução de LGPD para escolas particulares",
+        "section": "Último parágrafo"
+      }
+    },
+    "acervo-academico-digital-e-lgpd": {
+      "destination": "ensino-superior",
+      "question": "Sua instituição está digitalizando o acervo?",
+      "link": {
+        "mode": "append",
+        "text": "A TOGETHER ajuda a organizar documentos, contratos e processos na consultoria de LGPD para o ensino superior.",
+        "anchor": "consultoria de LGPD para o ensino superior",
+        "section": "Como a TOGETHER pode apoiar"
+      }
+    },
+    "lgpd-em-pesquisa-academica": {
+      "destination": "ensino-superior",
+      "question": "Sua instituição orienta quem pesquisa com dados pessoais?",
+      "link": {
+        "mode": "append",
+        "text": "A TOGETHER apoia documentos, contratos e orientação das equipes na consultoria de LGPD para o ensino superior.",
+        "anchor": "consultoria de LGPD para o ensino superior",
+        "section": "Como a TOGETHER pode apoiar"
+      }
+    },
+    "dados-pessoais-em-concessoes-rodoviarias": {
+      "destination": "rodovias",
+      "question": "Sabe quem responde por cada dado na sua concessão?",
+      "link": {
+        "mode": "append",
+        "text": "A TOGETHER ajuda a definir papéis e contratos nos serviços de LGPD para gestão de rodovias.",
+        "anchor": "serviços de LGPD para gestão de rodovias",
+        "section": "Como a TOGETHER pode apoiar"
+      }
+    },
+    "free-flow-e-lgpd": {
+      "destination": "rodovias",
+      "question": "Seu free flow explica o que faz com as placas?",
+      "link": {
+        "mode": "append",
+        "text": "Veja como a TOGETHER cuida dos dados de pedágio, cobrança e atendimento nos serviços de LGPD para gestão de rodovias.",
+        "anchor": "serviços de LGPD para gestão de rodovias",
+        "section": "Como a TOGETHER pode apoiar"
+      }
+    },
+    "videomonitoramento-em-rodovias": {
+      "destination": "rodovias",
+      "question": "Sabe quem pode ver as imagens da sua rodovia?",
+      "link": {
+        "mode": "append",
+        "text": "A TOGETHER ajuda a definir acessos e prazos de guarda nos serviços de LGPD para gestão de rodovias.",
+        "anchor": "serviços de LGPD para gestão de rodovias",
+        "section": "Como a TOGETHER pode apoiar"
+      }
+    }
+  }
+}
