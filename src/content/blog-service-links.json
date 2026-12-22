@@ -119,6 +119,21 @@
           "Fornecedores: acessos e obrigações de cada um"
         ]
       }
+    },
+    "escritorios": {
+      "href": "/solucoes/escritorios-de-advocacia",
+      "support": "O jurídico fica com o escritório. A implementação, com a TOGETHER.",
+      "button": "Ver a parceria para escritórios",
+      "box": {
+        "label": "Parceria para escritórios",
+        "title": "O jurídico fica com você,",
+        "accent": "a execução, com a TOGETHER",
+        "items": [
+          "Seu escritório mantém o cliente e a condução jurídica",
+          "A TOGETHER faz o diagnóstico e implanta os processos",
+          "Entregas e responsáveis combinados antes de começar"
+        ]
+      }
     }
   },
   "articles": {
@@ -560,6 +575,1540 @@
         "text": "A TOGETHER ajuda a definir acessos e prazos de guarda nos serviços de LGPD para gestão de rodovias.",
         "anchor": "serviços de LGPD para gestão de rodovias",
         "section": "Como a TOGETHER pode apoiar"
+      }
+    },
+    "whatsapp-business-e-lgpd": {
+      "destination": "consultoria",
+      "question": "Sua equipe recebe documentos pelo WhatsApp?",
+      "link": {
+        "mode": "wrap",
+        "text": "Em consultoria em LGPD, o trabalho pode incluir inventário dos fluxos, matriz de bases legais, revisão de opt-in, política de privacidade, regras para grupos, desenho de perfis de acesso, retenção, fornecedores, contratos e plano de resposta a incidentes.",
+        "anchor": "consultoria em LGPD",
+        "section": "Como a TOGETHER pode apoiar"
+      }
+    },
+    "lgpd-e-o-mercado-livre-de-energia-a-adequacao-como-estrategia": {
+      "destination": "consultoria",
+      "question": "Sua comercializadora mostra que cuida dos dados?",
+      "link": {
+        "mode": "append",
+        "text": "A TOGETHER ajuda a organizar dados, contratos e evidências na consultoria de adequação à LGPD.",
+        "anchor": "consultoria de adequação à LGPD",
+        "section": "Último parágrafo"
+      }
+    },
+    "medidores-inteligentes-energia-lgpd-dados-consumo": {
+      "destination": "consultoria",
+      "question": "Sabe o que o consumo de energia revela sobre o cliente?",
+      "link": {
+        "mode": "append",
+        "text": "A TOGETHER ajuda a mapear medição, acessos e fornecedores na consultoria de adequação à LGPD.",
+        "anchor": "consultoria de adequação à LGPD",
+        "section": "Como a TOGETHER pode apoiar empresas de energia"
+      }
+    },
+    "o-desafio-da-adequacao-a-lgpd-no-setor-eletrico-um-desafio-para-titas-aneel-x-anpd": {
+      "destination": "consultoria",
+      "question": "Sua empresa de energia já se adequou à LGPD?",
+      "link": {
+        "mode": "append",
+        "text": "A TOGETHER junta jurídico e tecnologia no mesmo time na consultoria de adequação à LGPD.",
+        "anchor": "consultoria de adequação à LGPD",
+        "section": "Último parágrafo"
+      }
+    },
+    "biometria-nos-bancos-prevencao-fraude": {
+      "destination": "consultoria",
+      "question": "Vai usar biometria para evitar fraudes?",
+      "link": {
+        "mode": "wrap",
+        "text": "A TOGETHER realiza consultoria em LGPD para mapear fluxos biométricos, revisar hipóteses legais, comparar alternativas, avaliar fornecedores, estruturar retenção e organizar evidências de necessidade.",
+        "anchor": "consultoria em LGPD",
+        "section": "Como a TOGETHER pode apoiar"
+      }
+    },
+    "lgpd-na-pratica-o-setor-bancario-e-a-sensibilidade-dos-dados-tratados": {
+      "destination": "consultoria",
+      "question": "Seu banco ou fintech sabe quais dados pedem mais cuidado?",
+      "link": {
+        "mode": "append",
+        "text": "A TOGETHER ajuda a mapear dados e a definir prioridades na consultoria de adequação à LGPD.",
+        "anchor": "consultoria de adequação à LGPD",
+        "section": "Último parágrafo"
+      }
+    },
+    "lgpd-na-cobranca": {
+      "destination": "consultoria",
+      "question": "Sua cobrança protege os dados de quem deve?",
+      "link": {
+        "mode": "wrap",
+        "text": "A consultoria em LGPD pode apoiar a revisão dos roteiros, dos contratos e das rotinas de correção.",
+        "anchor": "consultoria em LGPD",
+        "section": "Como a TOGETHER apoia a operação"
+      }
+    },
+    "lgpd-para-corretores-de-seguros": {
+      "destination": "consultoria",
+      "question": "Sua corretora protege os documentos dos clientes?",
+      "link": {
+        "mode": "wrap",
+        "text": "Na consultoria em LGPD, a TOGETHER apoia a revisão de processos, contratos e comunicações com clientes.",
+        "anchor": "consultoria em LGPD",
+        "section": "Como a TOGETHER pode ajudar"
+      }
+    },
+    "open-finance-e-lgpd": {
+      "destination": "consultoria",
+      "question": "Sua empresa usa dados do Open Finance?",
+      "link": {
+        "mode": "wrap",
+        "text": "A TOGETHER pode conduzir consultoria em LGPD para revisar jornadas de consentimento, inventário de APIs, bases legais, telas, contratos, retenção, modelos analíticos e controles de segurança em produtos financeiros.",
+        "anchor": "consultoria em LGPD",
+        "section": "Como a TOGETHER pode apoiar"
+      }
+    },
+    "pessoas-politicamente-expostas": {
+      "destination": "consultoria",
+      "question": "Sua equipe sabe explicar uma recusa de crédito sem expor dados?",
+      "link": {
+        "mode": "retarget",
+        "text": "A consultoria em LGPD da TOGETHER começa pelo mapeamento de dados: a equipe acompanha de onde vêm as informações, em quais sistemas ficam e quem as consulta.",
+        "anchor": "consultoria em LGPD da TOGETHER",
+        "section": "Conclusão"
+      }
+    },
+    "transferencia-internacional-dados-saas-cloud-fornecedores-globais": {
+      "destination": "consultoria",
+      "question": "Seus fornecedores guardam dados fora do Brasil?",
+      "link": {
+        "mode": "append",
+        "text": "A TOGETHER ajuda a mapear fornecedores e compartilhamentos na consultoria de adequação à LGPD.",
+        "anchor": "consultoria de adequação à LGPD",
+        "section": "Como a TOGETHER pode apoiar"
+      }
+    },
+    "assistentes-de-reuniao-com-ia": {
+      "destination": "consultoria",
+      "question": "Sua equipe grava reuniões com IA?",
+      "link": {
+        "mode": "wrap",
+        "text": "A consultoria em LGPD pode mapear categorias de reunião, avaliar fundamentos, revisar transparência e contratos, desenhar retenção, testar integrações e criar regras que as equipes consigam aplicar sem interromper a colaboração.",
+        "anchor": "consultoria em LGPD",
+        "section": "Como a TOGETHER pode apoiar"
+      }
+    },
+    "ia-no-rh-triagem-automatica-lgpd": {
+      "destination": "consultoria",
+      "question": "Seu RH vai contratar uma ferramenta de IA?",
+      "link": {
+        "mode": "append",
+        "text": "A TOGETHER ajuda o RH a mapear dados e fornecedores na consultoria de adequação à LGPD.",
+        "anchor": "consultoria de adequação à LGPD",
+        "section": "Como a TOGETHER pode apoiar"
+      }
+    },
+    "o-desafio-da-privacidade-com-inteligencias-artificiais": {
+      "destination": "consultoria",
+      "question": "Sabe quais dados não devem entrar em uma IA?",
+      "link": {
+        "mode": "append",
+        "text": "A TOGETHER ajuda a mapear dados e fornecedores antes do uso na consultoria de adequação à LGPD.",
+        "anchor": "consultoria de adequação à LGPD",
+        "section": "Último parágrafo"
+      }
+    },
+    "os-desafios-na-implementacao-do-sistema-biometrico-de-reconhecimento-facial": {
+      "destination": "consultoria",
+      "question": "Sabe o que testar antes de usar reconhecimento facial?",
+      "link": {
+        "mode": "append",
+        "text": "A TOGETHER ajuda a avaliar riscos e fornecedores antes da contratação na consultoria de adequação à LGPD.",
+        "anchor": "consultoria de adequação à LGPD",
+        "section": "Último parágrafo"
+      }
+    },
+    "reconhecimento-facial-ia-lgpd-biometria": {
+      "destination": "consultoria",
+      "question": "Vai adotar reconhecimento facial?",
+      "link": {
+        "mode": "append",
+        "text": "A TOGETHER ajuda a avaliar necessidade, riscos e fornecedores na consultoria de adequação à LGPD.",
+        "anchor": "consultoria de adequação à LGPD",
+        "section": "Como a TOGETHER pode apoiar"
+      }
+    },
+    "transparencia-em-ia": {
+      "destination": "consultoria",
+      "question": "Seu chatbot avisa que é uma IA?",
+      "link": {
+        "mode": "wrap",
+        "text": "A TOGETHER oferece consultoria em LGPD para mapear fluxos de dados, revisar inventário de IA, mensagens, contratos, bases legais, riscos e evidências.",
+        "anchor": "consultoria em LGPD",
+        "section": "Como a TOGETHER pode apoiar"
+      }
+    },
+    "due-diligence-de-privacidade": {
+      "destination": "consultoria",
+      "question": "Vai comprar ou vender uma empresa?",
+      "link": {
+        "mode": "wrap",
+        "text": "A TOGETHER pode conduzir consultoria em LGPD para definir escopo, organizar solicitações ao data room, revisar fluxos, contratos, fornecedores, incidentes e evidências.",
+        "anchor": "consultoria em LGPD",
+        "section": "Como a TOGETHER pode apoiar"
+      }
+    },
+    "ia-no-judiciario-escritorios-juridicos-lgpd": {
+      "destination": "consultoria",
+      "question": "Seu escritório usa IA com dados de clientes?",
+      "link": {
+        "mode": "append",
+        "text": "A TOGETHER ajuda o escritório a mapear dados e a definir regras de uso na consultoria de adequação à LGPD.",
+        "anchor": "consultoria de adequação à LGPD",
+        "section": "Como a TOGETHER pode apoiar o mercado jurídico"
+      }
+    },
+    "anonimizacao-de-dados": {
+      "destination": "consultoria",
+      "question": "Quer compartilhar dados sem identificar ninguém?",
+      "link": {
+        "mode": "wrap",
+        "text": "A TOGETHER pode apoiar esse trabalho por meio de consultoria em LGPD, organizando o mapeamento do fluxo, os critérios de liberação e a documentação das decisões com as equipes técnicas.",
+        "anchor": "consultoria em LGPD",
+        "section": "Revisão contínua e apoio da TOGETHER"
+      }
+    },
+    "arquivos-fisicos-e-lgpd": {
+      "destination": "consultoria",
+      "question": "Sabe quais dados pessoais ainda estão no papel?",
+      "link": {
+        "mode": "wrap",
+        "text": "A TOGETHER pode conduzir uma consultoria em LGPD voltada ao ciclo de vida documental, com inventário de acervos, visitas amostrais, matriz de retenção, revisão de contratos, desenho de cadeia de custódia, critérios de descarte e integração do papel ao plano de incidentes.",
+        "anchor": "consultoria em LGPD",
+        "section": "Como a TOGETHER pode apoiar"
+      }
+    },
+    "como-evitar-o-uso-indevido-do-legitimo-interesse": {
+      "destination": "consultoria",
+      "question": "Sabe justificar cada uso de dados na sua empresa?",
+      "link": {
+        "mode": "append",
+        "text": "A TOGETHER analisa finalidades e bases legais de cada processo na consultoria de adequação à LGPD.",
+        "anchor": "consultoria de adequação à LGPD",
+        "section": "Último parágrafo"
+      }
+    },
+    "copia-de-documentos": {
+      "destination": "consultoria",
+      "question": "Sua empresa guarda cópias de documentos sem precisar?",
+      "link": {
+        "mode": "wrap",
+        "text": "A consultoria em LGPD pode apoiar o mapeamento da cópia de documentos entre formulários, sistemas e fornecedores, confrontando o fluxo com a finalidade declarada.",
+        "anchor": "consultoria em LGPD",
+        "section": "Como a TOGETHER pode apoiar a revisão"
+      }
+    },
+    "lgpd-em-ongs": {
+      "destination": "consultoria",
+      "question": "Sua ONG protege os dados de quem ela ajuda?",
+      "link": {
+        "mode": "wrap",
+        "text": "Para sustentar essas decisões, a TOGETHER oferece consultoria em LGPD a partir do mapeamento dos dados.",
+        "anchor": "consultoria em LGPD",
+        "section": "Como a TOGETHER ajuda a organizar essa rotina"
+      }
+    },
+    "lgpd-em-condominios": {
+      "destination": "consultoria",
+      "question": "Seu condomínio usa biometria na entrada?",
+      "link": {
+        "mode": "wrap",
+        "text": "A TOGETHER atua com consultoria em LGPD para transformar a discussão condominial em decisões verificáveis: inventário dos fluxos da portaria, avaliação de biometria e alternativas, revisão de avisos, análise de base legal, matriz de acesso, cláusulas para fornecedores e plano de retenção.",
+        "anchor": "consultoria em LGPD",
+        "section": "Como a TOGETHER pode apoiar"
+      }
+    },
+    "lgpd-sindicatos-laborais": {
+      "destination": "consultoria",
+      "question": "Seu sindicato protege os dados dos filiados?",
+      "link": {
+        "mode": "wrap",
+        "text": "A consultoria em LGPD pode apoiar a revisão de formulários, permissões e contratos.",
+        "anchor": "consultoria em LGPD",
+        "section": "Como a TOGETHER pode apoiar essa organização"
+      }
+    },
+    "lgpd-sindicatos-patronais": {
+      "destination": "consultoria",
+      "question": "Seu sindicato sabe quem acessa os dados dos associados?",
+      "link": {
+        "mode": "wrap",
+        "text": "A consultoria em LGPD pode transformar esse levantamento em revisão de formulários, contratos e prioridades de acesso.",
+        "anchor": "consultoria em LGPD",
+        "section": "Como a TOGETHER pode apoiar essa organização"
+      }
+    },
+    "lgpd-na-hotelaria": {
+      "destination": "consultoria",
+      "question": "Seu hotel sabe quais dados pedir no check-in?",
+      "link": {
+        "mode": "wrap",
+        "text": "A TOGETHER pode apoiar a LGPD na hotelaria por meio de consultoria em LGPD voltada ao mapeamento da jornada, à revisão de formulários e contratos e à definição de acessos e retenção.",
+        "anchor": "consultoria em LGPD",
+        "section": "Como a TOGETHER pode apoiar a operação"
+      }
+    },
+    "lgpd-nas-igrejas": {
+      "destination": "consultoria",
+      "question": "Sua igreja cuida bem dos dados dos membros?",
+      "link": {
+        "mode": "wrap",
+        "text": "A TOGETHER pode apoiar a LGPD nas igrejas com consultoria em LGPD voltada ao mapeamento de cadastros, revisão de formulários, fornecedores e critérios de acesso.",
+        "anchor": "consultoria em LGPD",
+        "section": "Como a TOGETHER pode apoiar"
+      }
+    },
+    "lgpd-no-agronegocio": {
+      "destination": "consultoria",
+      "question": "Sabe onde estão os dados de produtores e trabalhadores?",
+      "link": {
+        "mode": "wrap",
+        "text": "Na consultoria em LGPD, a TOGETHER apoia a revisão de processos, contratos e comunicações.",
+        "anchor": "consultoria em LGPD",
+        "section": "Como a TOGETHER pode ajudar"
+      }
+    },
+    "lgpd-para-escritorios-de-contabilidade": {
+      "destination": "consultoria",
+      "question": "Seu escritório contábil protege os dados dos clientes?",
+      "link": {
+        "mode": "wrap",
+        "text": "A TOGETHER pode realizar consultoria em LGPD para mapear processos contábeis, definir papéis, revisar contratos com clientes, avaliar fornecedores, organizar bases legais, criar matriz de retenção e ajustar políticas internas.",
+        "anchor": "consultoria em LGPD",
+        "section": "Como a TOGETHER pode apoiar"
+      }
+    },
+    "lgpd-para-imobiliarias": {
+      "destination": "consultoria",
+      "question": "Sua imobiliária sabe quais documentos pode pedir?",
+      "link": {
+        "mode": "wrap",
+        "text": "A TOGETHER pode apoiar a LGPD para imobiliárias por meio de consultoria em LGPD voltada ao mapeamento da jornada, à revisão dos formulários e aos acordos com parceiros.",
+        "anchor": "consultoria em LGPD",
+        "section": "Como organizar a implementação com a TOGETHER"
+      }
+    },
+    "apps-de-entrega-lgpd": {
+      "destination": "consultoria",
+      "question": "Seu aplicativo explica as decisões que toma?",
+      "link": {
+        "mode": "wrap",
+        "text": "A consultoria em LGPD da TOGETHER ajuda empresas digitais a transformar privacidade em rotina de produto.",
+        "anchor": "consultoria em LGPD",
+        "section": "Como a TOGETHER pode apoiar"
+      }
+    },
+    "rastreadores-em-aplicativos": {
+      "destination": "consultoria",
+      "question": "Sabe para quem o seu aplicativo envia dados?",
+      "link": {
+        "mode": "wrap",
+        "text": "Na consultoria em LGPD, a TOGETHER ajuda a revisar processos e responsabilidades de fornecedores.",
+        "anchor": "consultoria em LGPD",
+        "section": "Como a TOGETHER ajuda"
+      }
+    },
+    "aso-demissional": {
+      "destination": "consultoria",
+      "question": "Seu RH sabe quais dados de saúde pode guardar?",
+      "link": {
+        "mode": "wrap",
+        "text": "A consultoria em LGPD da TOGETHER começa pelo mapeamento de dados, que mostra por onde cada informação passa e quem consegue consultá-la.",
+        "anchor": "consultoria em LGPD",
+        "section": "Conclusão"
+      }
+    },
+    "byod": {
+      "destination": "consultoria",
+      "question": "Sua equipe usa o celular pessoal no trabalho?",
+      "link": {
+        "mode": "append",
+        "text": "A TOGETHER ajuda a definir regras de acesso e a orientar a equipe na consultoria de adequação à LGPD.",
+        "anchor": "consultoria de adequação à LGPD",
+        "section": "Como a TOGETHER pode apoiar essa organização"
+      }
+    },
+    "banco-de-curriculos": {
+      "destination": "consultoria",
+      "question": "Seu RH sabe quando apagar um currículo?",
+      "link": {
+        "mode": "wrap",
+        "text": "A consultoria em LGPD da TOGETHER pode apoiar o mapeamento do fluxo, a revisão das justificativas de retenção e a definição de responsabilidades entre RH, jurídico e TI.",
+        "anchor": "consultoria em LGPD",
+        "section": "Como a TOGETHER pode apoiar a rotina"
+      }
+    },
+    "canal-de-denuncias-e-lgpd": {
+      "destination": "consultoria",
+      "question": "Seu canal de denúncias protege quem fala?",
+      "link": {
+        "mode": "wrap",
+        "text": "Em projetos de consultoria em LGPD, o trabalho pode incluir inventário do fluxo de denúncias, matriz de bases legais, revisão de formulário e política, desenho de perfis de acesso, avaliação de fornecedor, cláusulas contratuais, retenção e roteiro de resposta a incidentes.",
+        "anchor": "consultoria em LGPD",
+        "section": "Como a TOGETHER pode apoiar"
+      }
+    },
+    "dados-de-ex-funcionarios": {
+      "destination": "consultoria",
+      "question": "Sabe por quanto tempo guardar dados de ex-funcionários?",
+      "link": {
+        "mode": "wrap",
+        "text": "A TOGETHER pode conduzir consultoria em LGPD para mapear a jornada trabalhista, classificar documentos, revisar bases legais, construir a matriz de retenção e transformar regras em tarefas para RH, jurídico, tecnologia e fornecedores.",
+        "anchor": "consultoria em LGPD",
+        "section": "Como a TOGETHER pode apoiar"
+      }
+    },
+    "monitoramento-de-funcionarios": {
+      "destination": "consultoria",
+      "question": "Sua empresa monitora o trabalho da equipe?",
+      "link": {
+        "mode": "wrap",
+        "text": "A TOGETHER pode conduzir consultoria em LGPD para revisar práticas de controle no trabalho, mapear dados, classificar riscos, avaliar bases legais, definir avisos internos, ajustar retenção e revisar contratos de tecnologia.",
+        "anchor": "consultoria em LGPD",
+        "section": "Como a TOGETHER pode apoiar"
+      }
+    },
+    "o-impacto-da-lei-geral-de-protecao-de-dados-nas-relacoes-de-trabalho": {
+      "destination": "consultoria",
+      "question": "Seu RH já se adequou à LGPD?",
+      "link": {
+        "mode": "append",
+        "text": "A TOGETHER ajuda o RH a mapear dados, prazos e acessos na consultoria de adequação à LGPD.",
+        "anchor": "consultoria de adequação à LGPD",
+        "section": "Último parágrafo"
+      }
+    },
+    "ia-no-prontuario-eletronico": {
+      "destination": "consultoria",
+      "question": "Seu hospital ou clínica usa IA no prontuário?",
+      "link": {
+        "mode": "wrap",
+        "text": "Em consultoria em LGPD, o trabalho pode incluir inventário de dados de saúde, avaliação de base legal, análise de fornecedor, revisão contratual, ficha técnica de IA, política de retenção, controles de acesso, transparência ao paciente e roteiro de resposta a incidentes.",
+        "anchor": "consultoria em LGPD",
+        "section": "Como a TOGETHER pode apoiar"
+      }
+    },
+    "lgpd-em-laboratorios-de-analises-clinicas": {
+      "destination": "consultoria",
+      "question": "Seu laboratório protege os exames da coleta à entrega?",
+      "link": {
+        "mode": "wrap",
+        "text": "Na consultoria em LGPD, a TOGETHER apoia a revisão de processos, contratos e comunicação com pacientes.",
+        "anchor": "consultoria em LGPD",
+        "section": "Como a TOGETHER ajuda"
+      }
+    },
+    "lgpd-em-planos-de-saude": {
+      "destination": "consultoria",
+      "question": "Sua operadora sabe o que pode enviar ao empregador?",
+      "link": {
+        "mode": "append",
+        "text": "A TOGETHER ajuda a mapear esses repasses e a rever contratos na consultoria de adequação à LGPD.",
+        "anchor": "consultoria de adequação à LGPD",
+        "section": "Como a TOGETHER ajuda a organizar esses fluxos"
+      }
+    },
+    "lgpd-na-pratica-como-proteger-dados-sensiveis-de-saude-em-ambientes-hospitalares": {
+      "destination": "consultoria",
+      "question": "Seu hospital controla quem vê cada prontuário?",
+      "link": {
+        "mode": "append",
+        "text": "A TOGETHER ajuda a mapear acessos, fornecedores e prazos na consultoria de adequação à LGPD.",
+        "anchor": "consultoria de adequação à LGPD",
+        "section": "Último parágrafo"
+      }
+    },
+    "lgpd-na-industria-farmaceutica": {
+      "destination": "consultoria",
+      "question": "Sua indústria separa os relatos de pacientes do marketing?",
+      "link": {
+        "mode": "wrap",
+        "text": "A consultoria em LGPD pode apoiar a revisão de formulários, contratos e responsabilidades entre áreas.",
+        "anchor": "consultoria em LGPD",
+        "section": "Como a TOGETHER ajuda a organizar a farmacovigilância"
+      }
+    },
+    "lgpd-na-odontologia": {
+      "destination": "consultoria",
+      "question": "Seu consultório protege as fotos dos pacientes?",
+      "link": {
+        "mode": "wrap",
+        "text": "A consultoria em LGPD pode organizar o mapa de dados, revisar permissões, contratos com laboratórios e fornecedores e estruturar a separação entre documentação clínica e autorização de imagem.",
+        "anchor": "consultoria em LGPD",
+        "section": "Como a TOGETHER pode apoiar o consultório"
+      }
+    },
+    "lgpd-na-psicologia": {
+      "destination": "consultoria",
+      "question": "Seu consultório cuida bem do sigilo dos pacientes?"
+    },
+    "notificacao-de-incidente-em-laboratorios": {
+      "destination": "consultoria",
+      "question": "Já combinou quem avisa o paciente em um incidente?"
+    },
+    "prontuario-veterinario": {
+      "destination": "consultoria",
+      "question": "Sua clínica sabe a quem entregar o prontuário?",
+      "link": {
+        "mode": "wrap",
+        "text": "Na consultoria em LGPD, a TOGETHER começa pelo mapeamento de dados, que mostra por onde passam os documentos e quem consegue acessá-los.",
+        "anchor": "consultoria em LGPD",
+        "section": "Conclusão"
+      }
+    },
+    "acesso-indevido-a-dados": {
+      "destination": "consultoria",
+      "question": "Sabe se alguém consulta dados sem precisar?",
+      "link": {
+        "mode": "wrap",
+        "text": "A TOGETHER pode apoiar a revisão desse fluxo por meio de consultoria em LGPD, conectando mapeamento de atividades, critérios de permissão, políticas e treinamento.",
+        "anchor": "consultoria em LGPD",
+        "section": "Treinamento e apoio para sustentar os controles"
+      }
+    },
+    "alerta-de-ameaca-cibernetica": {
+      "destination": "consultoria",
+      "question": "Sabe quais dados estão em jogo quando chega um alerta?"
+    },
+    "backup-imutavel": {
+      "destination": "consultoria",
+      "question": "Sabe quais dados precisam voltar primeiro depois de uma falha?",
+      "link": {
+        "mode": "wrap",
+        "text": "A consultoria em LGPD da TOGETHER começa pelo mapeamento de dados, que consiste em localizar os dados e identificar quem os usa e guarda.",
+        "anchor": "consultoria em LGPD",
+        "section": "Conclusão"
+      }
+    },
+    "classificacao-da-informacao": {
+      "destination": "consultoria",
+      "question": "Quer organizar quem pode ver cada tipo de informação?",
+      "link": {
+        "mode": "append",
+        "text": "A TOGETHER ajuda a definir responsáveis e acessos na consultoria de adequação à LGPD.",
+        "anchor": "consultoria de adequação à LGPD",
+        "section": "Como a TOGETHER pode apoiar essa organização"
+      }
+    },
+    "criptografia-de-dados": {
+      "destination": "consultoria",
+      "question": "Sabe quais dados da empresa precisam de mais proteção?"
+    },
+    "descarte-de-eletronicos": {
+      "destination": "consultoria",
+      "question": "Sabe quais dados saem da empresa junto com os equipamentos?",
+      "link": {
+        "mode": "wrap",
+        "text": "Sua consultoria em LGPD começa com o mapeamento de dados, também chamado de data mapping.",
+        "anchor": "consultoria em LGPD",
+        "section": "Como a TOGETHER ajuda a preparar a próxima retirada?"
+      }
+    },
+    "gestao-de-vulnerabilidades": {
+      "destination": "consultoria",
+      "question": "Sabe quais falhas de sistema expõem dados pessoais?",
+      "link": {
+        "mode": "wrap",
+        "text": "A consultoria em LGPD parte do mapeamento para identificar fluxos, responsáveis e pontos que precisam de atenção.",
+        "anchor": "consultoria em LGPD",
+        "section": "Como a TOGETHER pode apoiar essa rotina"
+      }
+    },
+    "incidente-no-e-commerce": {
+      "destination": "consultoria",
+      "question": "Sua loja sabe o que fazer nas primeiras horas de um incidente?"
+    },
+    "logs-de-auditoria": {
+      "destination": "consultoria",
+      "question": "Sua empresa consegue mostrar quem abriu cada cadastro?",
+      "link": {
+        "mode": "wrap",
+        "text": "Na consultoria em LGPD, a TOGETHER começa pelo mapeamento de dados: acompanha por onde as informações passam, quem as recebe e onde ficam as cópias.",
+        "anchor": "consultoria em LGPD",
+        "section": "Conclusão"
+      }
+    },
+    "manutencao-programada-de-ti": {
+      "destination": "consultoria",
+      "question": "Sabe quais dados não podem parar na manutenção?"
+    },
+    "plano-de-continuidade-de-negocios": {
+      "destination": "consultoria",
+      "question": "Sabe quais processos com dados pessoais não podem parar?"
+    },
+    "prevencao-de-perda-de-dados": {
+      "destination": "consultoria",
+      "question": "Sabe quais dados não podem sair da empresa?"
+    },
+    "seguranca-em-nuvem": {
+      "destination": "consultoria",
+      "question": "Sabe quais dados pessoais estão na nuvem e quem acessa?",
+      "link": {
+        "mode": "wrap",
+        "text": "A consultoria em LGPD ajuda a organizar responsabilidades, revisar necessidades de acesso e priorizar ajustes com a equipe técnica.",
+        "anchor": "consultoria em LGPD",
+        "section": "Como a TOGETHER pode apoiar"
+      }
+    },
+    "senhas-em-texto-claro": {
+      "destination": "consultoria",
+      "question": "Seus sistemas antigos guardam senhas sem proteção?",
+      "link": {
+        "mode": "wrap",
+        "text": "Na consultoria em LGPD da TOGETHER, esse levantamento inicial se chama mapeamento de dados, ou data mapping.",
+        "anchor": "consultoria em LGPD",
+        "section": "Como a TOGETHER ajuda a definir prioridades"
+      }
+    },
+    "shadow-it": {
+      "destination": "consultoria",
+      "question": "Sabe em quais aplicativos estão os dados da empresa?"
+    },
+    "teste-de-invasao": {
+      "destination": "consultoria",
+      "question": "Sabe quais dados proteger antes de um teste de invasão?",
+      "link": {
+        "mode": "wrap",
+        "text": "A consultoria em LGPD pode apoiar a definição dos limites para dados reais e a análise das condições de compartilhamento.",
+        "anchor": "consultoria em LGPD",
+        "section": "Como a TOGETHER apoia essa contratação"
+      }
+    },
+    "zero-trust": {
+      "destination": "consultoria",
+      "question": "Sabe quem acessa cada dado na sua empresa?",
+      "link": {
+        "mode": "append",
+        "text": "A TOGETHER começa pelo mapa de dados e acessos na consultoria de adequação à LGPD.",
+        "anchor": "consultoria de adequação à LGPD",
+        "section": "Como a TOGETHER apoia esse planejamento"
+      }
+    },
+    "hospedagem-de-dados-publicos": {
+      "destination": "consultoria",
+      "question": "Sabe onde ficam os dados que você hospeda para o governo?"
+    },
+    "cookies-e-lgpd": {
+      "destination": "consultoria",
+      "question": "O aviso de cookies do seu site funciona como deveria?",
+      "link": {
+        "mode": "wrap",
+        "text": "A TOGETHER pode apoiar cookies e LGPD por meio de consultoria em LGPD voltada ao mapeamento das operações, análise de bases legais, revisão das informações e organização das pendências com fornecedores.",
+        "anchor": "consultoria em LGPD",
+        "section": "Como a TOGETHER pode apoiar a revisão"
+      }
+    },
+    "dark-patterns-lgpd": {
+      "destination": "consultoria",
+      "question": "Seu site deixa o cliente escolher de verdade?",
+      "link": {
+        "mode": "wrap",
+        "text": "A consultoria em LGPD da TOGETHER revisa jornadas digitais sob a ótica de privacidade by design e experiência do usuário.",
+        "anchor": "consultoria em LGPD",
+        "section": "Como a TOGETHER pode apoiar"
+      }
+    },
+    "imagens-de-cameras": {
+      "destination": "consultoria",
+      "question": "Sua loja compartilha imagens de câmeras?",
+      "link": {
+        "mode": "wrap",
+        "text": "Na consultoria em LGPD, a TOGETHER pode apoiar a revisão das finalidades, dos critérios de decisão e dos documentos que orientam esse percurso.",
+        "anchor": "consultoria em LGPD",
+        "section": "Como a TOGETHER pode apoiar a operação"
+      }
+    },
+    "lgpd-em-eventos": {
+      "destination": "consultoria",
+      "question": "Vai fazer um evento e coletar dados dos participantes?",
+      "link": {
+        "mode": "append",
+        "text": "A TOGETHER ajuda a rever formulários, contratos e prazos de guarda na consultoria de adequação à LGPD.",
+        "anchor": "consultoria de adequação à LGPD",
+        "section": "Como a TOGETHER ajuda a organizar a LGPD em eventos"
+      }
+    },
+    "lgpd-no-e-commerce": {
+      "destination": "consultoria",
+      "question": "Sua loja virtual cuida dos dados depois da compra?",
+      "link": {
+        "mode": "wrap",
+        "text": "A consultoria em LGPD pode apoiar o mapeamento da jornada, a avaliação de bases legais, a revisão de fornecedores e a construção das regras de retenção.",
+        "anchor": "consultoria em LGPD",
+        "section": "Como a TOGETHER pode apoiar a operação"
+      }
+    },
+    "opt-out-no-crm": {
+      "destination": "consultoria",
+      "question": "Seu CRM para de enviar quando o cliente pede?",
+      "link": {
+        "mode": "wrap",
+        "text": "A consultoria em LGPD conecta jurídico, marketing, atendimento e tecnologia para definir escopo, responsabilidades, fornecedores, evidências e critérios de teste sem prometer risco zero ou validar campanhas de forma genérica.",
+        "anchor": "consultoria em LGPD",
+        "section": "Como a TOGETHER apoia"
+      }
+    },
+    "programas-de-fidelidade-e-lgpd": {
+      "destination": "consultoria",
+      "question": "Seu programa de fidelidade explica o que faz com os dados?",
+      "link": {
+        "mode": "wrap",
+        "text": "A TOGETHER apoia programas de fidelidade e LGPD com consultoria em LGPD aplicada ao ciclo de CRM: mapeamento de dados, revisão de bases legais por finalidade, testes de legítimo interesse, política de privacidade, centro de preferências, revisão de parceiros, matriz de acessos e plano de retenção.",
+        "anchor": "consultoria em LGPD",
+        "section": "Como a TOGETHER pode apoiar"
+      }
+    },
+    "prospeccao-b2b-e-lgpd": {
+      "destination": "consultoria",
+      "question": "Seu time comercial sabe a origem de cada contato?",
+      "link": {
+        "mode": "wrap",
+        "text": "Em consultoria em LGPD, podemos revisar fluxos de prospecção, construir teste de balanceamento, mapear bases e fornecedores, ajustar política de privacidade, criar regras de opt-out, revisar contratos e orientar cadências por canal.",
+        "anchor": "consultoria em LGPD",
+        "section": "Como a TOGETHER pode apoiar"
+      }
+    },
+    "robocalls-com-ia": {
+      "destination": "consultoria",
+      "question": "Vai usar IA para ligar para clientes?",
+      "link": {
+        "mode": "wrap",
+        "text": "A consultoria em LGPD conecta marketing, CRM, telecom, segurança e jurídico nas decisões sobre robocalls com IA.",
+        "anchor": "consultoria em LGPD",
+        "section": "Como a TOGETHER apoia"
+      }
+    },
+    "lgpd-distribuidoras-de-combustiveis": {
+      "destination": "consultoria",
+      "question": "Sua distribuidora protege os dados do pedido à entrega?",
+      "link": {
+        "mode": "wrap",
+        "text": "A consultoria em LGPD pode apoiar a análise dos campos compartilhados, a definição de responsabilidades com transportadoras e a revisão de canais de envio.",
+        "anchor": "consultoria em LGPD",
+        "section": "Como a TOGETHER pode apoiar a jornada de entrega"
+      }
+    },
+    "lgpd-operacoes-offshore": {
+      "destination": "consultoria",
+      "question": "Sabe quem acessa os dados de quem embarca?",
+      "link": {
+        "mode": "wrap",
+        "text": "A consultoria em LGPD pode apoiar a revisão de formulários, bases legais, contratos e perfis de acesso.",
+        "anchor": "consultoria em LGPD",
+        "section": "Como a TOGETHER apoia a mobilização"
+      }
+    },
+    "lgpd-operacoes-onshore": {
+      "destination": "consultoria",
+      "question": "Sabe quem vê os documentos das equipes de campo?",
+      "link": {
+        "mode": "wrap",
+        "text": "A consultoria em LGPD pode apoiar a revisão da matriz documental, das hipóteses legais e das permissões de consulta.",
+        "anchor": "consultoria em LGPD",
+        "section": "Como a TOGETHER apoia o fluxo entre campo e administração"
+      }
+    },
+    "lgpd-postos-de-combustiveis": {
+      "destination": "consultoria",
+      "question": "Seu posto sabe o que faz com o CPF dos clientes?",
+      "link": {
+        "mode": "wrap",
+        "text": "A consultoria em LGPD pode apoiar a matriz de finalidades, a avaliação dos fornecedores e a revisão das informações oferecidas ao consumidor.",
+        "anchor": "consultoria em LGPD",
+        "section": "Como a TOGETHER apoia a revisão da jornada"
+      }
+    },
+    "lgpd-em-refinarias": {
+      "destination": "consultoria",
+      "question": "Sabe quem ainda tem acesso depois da parada de manutenção?",
+      "link": {
+        "mode": "wrap",
+        "text": "A consultoria em LGPD pode apoiar a avaliação das bases legais, a revisão das solicitações documentais e os critérios de acesso e conservação.",
+        "anchor": "consultoria em LGPD",
+        "section": "Como a TOGETHER apoia essa organização"
+      }
+    },
+    "lgpd-servicos-de-pocos": {
+      "destination": "consultoria",
+      "question": "O cliente pede mais documentos da sua equipe do que precisa?",
+      "link": {
+        "mode": "wrap",
+        "text": "A consultoria em LGPD pode usar esse mapa para comparar exigências, revisar formulários e orientar a negociação de alternativas de comprovação.",
+        "anchor": "consultoria em LGPD",
+        "section": "Como a TOGETHER apoia prestadoras e áreas comerciais"
+      }
+    },
+    "lgpd-em-terminais": {
+      "destination": "consultoria",
+      "question": "Seu terminal sabe quais dados pedir a cada visitante?",
+      "link": {
+        "mode": "wrap",
+        "text": "A consultoria em LGPD pode apoiar a matriz de compartilhamentos, a avaliação das bases legais e a revisão dos fornecedores.",
+        "anchor": "consultoria em LGPD",
+        "section": "Como a TOGETHER organiza essa revisão"
+      }
+    },
+    "lgpd-revenda-de-glp": {
+      "destination": "consultoria",
+      "question": "Sua revenda protege os dados dos clientes?",
+      "link": {
+        "mode": "wrap",
+        "text": "A consultoria em LGPD pode apoiar a revisão dos campos, das bases legais e das instruções dadas aos fornecedores.",
+        "anchor": "consultoria em LGPD",
+        "section": "Como a TOGETHER apoia a organização dos pedidos"
+      }
+    },
+    "lgpd-apoio-maritimo": {
+      "destination": "consultoria",
+      "question": "Sabe quem recebe os documentos da sua tripulação?",
+      "link": {
+        "mode": "wrap",
+        "text": "A consultoria em LGPD pode apoiar a análise de finalidades, a revisão contratual e a definição dos recortes documentais.",
+        "anchor": "consultoria em LGPD",
+        "section": "Onde a TOGETHER pode ajudar o armador"
+      }
+    },
+    "lgpd-gas-natural": {
+      "destination": "consultoria",
+      "question": "Sabe quem acessa os dados dos motoristas?",
+      "link": {
+        "mode": "wrap",
+        "text": "A consultoria em LGPD pode apoiar a revisão de formulários de acesso, o desenho de compartilhamentos e a avaliação das responsabilidades com fornecedores.",
+        "anchor": "consultoria em LGPD",
+        "section": "Como a TOGETHER pode apoiar essas interfaces"
+      }
+    },
+    "lgpd-no-setor-de-oleo-e-gas": {
+      "destination": "consultoria",
+      "question": "Quer saber por onde começar a LGPD na sua operação?",
+      "link": {
+        "mode": "wrap",
+        "text": "A consultoria em LGPD pode usar esse diagnóstico para revisar formulários, justificar compartilhamentos e organizar ajustes contratuais.",
+        "anchor": "consultoria em LGPD",
+        "section": "Como a TOGETHER apoia a organização dos fluxos"
+      }
+    },
+    "o-que-e-lgpd": {
+      "destination": "consultoria",
+      "question": "Quer colocar a LGPD em prática na sua empresa?",
+      "link": {
+        "mode": "wrap",
+        "text": "A TOGETHER pode apoiar com consultoria em LGPD para mapear tratamentos, priorizar riscos, revisar fluxos, contratos e fornecedores, estruturar o atendimento a titulares e construir um plano executável.",
+        "anchor": "consultoria em LGPD",
+        "section": "Como a TOGETHER pode apoiar"
+      }
+    },
+    "o-que-e-seguranca-da-informacao": {
+      "destination": "consultoria",
+      "question": "Quer saber quais dados proteger primeiro?",
+      "link": {
+        "mode": "wrap",
+        "text": "Quando segurança e privacidade se cruzam, uma consultoria em LGPD pode mapear tratamentos, informações, sistemas, documentos físicos, fornecedores e riscos para transformar requisitos em controles com responsáveis e evidências.",
+        "anchor": "consultoria em LGPD",
+        "section": "Como a TOGETHER pode apoiar"
+      }
+    },
+    "gravacao-de-atendimento": {
+      "destination": "dpo",
+      "question": "Seu atendimento sabe responder quando o cliente pede a gravação?",
+      "link": {
+        "mode": "wrap",
+        "text": "Pelo DPO as a Service, serviço de apoio contínuo do responsável por proteção de dados, a TOGETHER orienta a equipe em dúvidas sobre entrega e guarda.",
+        "anchor": "DPO as a Service",
+        "section": "Conclusão"
+      }
+    },
+    "direitos-dos-clientes-setor-financeiro": {
+      "destination": "dpo",
+      "question": "Seu banco ou fintech responde bem aos pedidos dos clientes?",
+      "link": {
+        "mode": "wrap",
+        "text": "Com DPO as a Service, a instituição pode ter apoio contínuo na triagem de casos, na orientação das áreas, na revisão de negativas, no diálogo com titulares e no acompanhamento de indicadores.",
+        "anchor": "DPO as a Service",
+        "section": "Como a TOGETHER pode apoiar"
+      }
+    },
+    "vazamento-em-fornecedor": {
+      "destination": "dpo",
+      "question": "Seus fornecedores protegem os seus dados?",
+      "link": {
+        "mode": "wrap",
+        "text": "Com DPO as a Service, a TOGETHER apoia a governança contínua, as evidências e a articulação com fornecedores.",
+        "anchor": "DPO as a Service",
+        "section": "Como a TOGETHER apoia"
+      }
+    },
+    "agentes-ia-controle-acesso-dados-pessoais-lgpd": {
+      "destination": "dpo",
+      "question": "Sabe o que o seu agente de IA pode acessar?",
+      "link": {
+        "mode": "wrap",
+        "text": "A TOGETHER apoia empresas nessa jornada com DPO as a Service, governança de IA, revisão de fornecedores, políticas internas e estruturação de processos práticos para que inovação e proteção de dados caminhem juntas.",
+        "anchor": "DPO as a Service",
+        "section": "Conclusão: agentes de IA precisam de governança antes da escala"
+      }
+    },
+    "decisao-automatizada": {
+      "destination": "dpo",
+      "question": "Seu cliente pode pedir revisão de uma decisão automática?",
+      "link": {
+        "mode": "wrap",
+        "text": "Com DPO as a Service, a empresa também pode estruturar o encaminhamento contínuo de solicitações, acompanhar mudanças relevantes e articular as áreas responsáveis pela resposta.",
+        "anchor": "DPO as a Service",
+        "section": "Como a TOGETHER apoia"
+      }
+    },
+    "governanca-de-ia": {
+      "destination": "dpo",
+      "question": "Quer organizar o uso de IA na sua empresa?",
+      "link": {
+        "mode": "wrap",
+        "text": "Em um programa de governança de IA, o DPO as a Service pode dar continuidade à análise de novos casos, mudanças relevantes e demandas de titulares, preservando a separação entre aconselhamento, execução e aceitação do risco.",
+        "anchor": "DPO as a Service",
+        "section": "Como a TOGETHER apoia"
+      }
+    },
+    "governanca-de-agentes-de-ia": {
+      "destination": "dpo",
+      "question": "Quer usar agentes de IA com limites claros?",
+      "link": {
+        "mode": "wrap",
+        "text": "Também oferece DPO as a Service para acompanhar operação, fornecedores, incidentes, direitos de titulares e revisões periódicas com evidências para comitês.",
+        "anchor": "DPO as a Service",
+        "section": "Como a TOGETHER pode apoiar"
+      }
+    },
+    "triagem-automatizada": {
+      "destination": "dpo",
+      "question": "Seu RH consegue rever uma decisão tomada pela IA?",
+      "link": {
+        "mode": "wrap",
+        "text": "Com o DPO as a Service, apoio contínuo do responsável por proteção de dados, a equipe pode organizar a resposta a candidatos e conferir essas condições quando o fornecedor alterar o filtro.",
+        "anchor": "DPO as a Service",
+        "section": "Conclusão"
+      }
+    },
+    "lgpd-em-cartorios": {
+      "destination": "dpo",
+      "question": "Seu cartório tem um responsável pela proteção de dados?",
+      "link": {
+        "mode": "wrap",
+        "text": "O DPO as a Service oferece apoio contínuo às demandas de proteção de dados, conforme o escopo contratado.",
+        "anchor": "DPO as a Service",
+        "section": "Como a TOGETHER pode apoiar o cartório"
+      }
+    },
+    "pesquisa-de-clima-organizacional": {
+      "destination": "dpo",
+      "question": "Sua pesquisa interna protege mesmo quem responde?"
+    },
+    "vazamento-de-dados-de-saude": {
+      "destination": "dpo",
+      "question": "Seu hospital ou clínica tem um plano para incidentes?",
+      "link": {
+        "mode": "wrap",
+        "text": "Com o DPO as a Service, esse acompanhamento continua na rotina, conectando segurança, jurídico, atendimento e liderança antes e depois de um incidente.",
+        "anchor": "DPO as a Service",
+        "section": "Como a TOGETHER pode apoiar"
+      }
+    },
+    "ransomware": {
+      "destination": "dpo",
+      "question": "Sua empresa tem um plano pronto para um ataque?",
+      "link": {
+        "mode": "wrap",
+        "text": "O DPO as a Service é o serviço de responsável externo pela proteção de dados.",
+        "anchor": "DPO as a Service",
+        "section": "Como a TOGETHER apoia a preparação"
+      }
+    },
+    "simulado-de-incidente-lgpd": {
+      "destination": "dpo",
+      "question": "Quer testar se a empresa sabe agir em um incidente?",
+      "link": {
+        "mode": "wrap",
+        "text": "Com DPO as a Service, a TOGETHER pode apoiar a avaliação de risco ou dano relevante, organizar a participação do encarregado, acompanhar medidas corretivas e manter a governança preparada entre os exercícios.",
+        "anchor": "DPO as a Service",
+        "section": "Como a TOGETHER pode apoiar"
+      }
+    },
+    "transparencia-lgpd-pedidos-informacao-dados-pessoais": {
+      "destination": "dpo",
+      "question": "Seu órgão sabe responder pedidos sem expor dados?",
+      "link": {
+        "mode": "wrap",
+        "text": "O trabalho pode incluir desenho de fluxos de resposta, matriz de decisão, modelos de documentos, treinamento de equipes, revisão de políticas, orientação para anonimização e apoio do DPO as a Service em casos mais sensíveis.",
+        "anchor": "DPO as a Service",
+        "section": "Como a TOGETHER pode apoiar"
+      }
+    },
+    "o-que-e-anpd": {
+      "destination": "dpo",
+      "question": "Quer ajuda para acompanhar as regras da ANPD?",
+      "link": {
+        "mode": "wrap",
+        "text": "Com DPO as a Service, a empresa pode manter um ponto de coordenação contínuo para monitorar normas e consultas, receber temas do canal de titulares, apoiar respostas regulatórias e acompanhar correções com as áreas responsáveis.",
+        "anchor": "DPO as a Service",
+        "section": "Como a TOGETHER pode apoiar"
+      }
+    },
+    "atendimento-cliente-lgpd-autenticacao-incidente-dados": {
+      "destination": "treinamentos",
+      "question": "Seu atendimento confirma quem está do outro lado?",
+      "link": {
+        "mode": "append",
+        "text": "A TOGETHER prepara as equipes com situações da rotina. Conheça os treinamentos de LGPD por área.",
+        "anchor": "treinamentos de LGPD por área",
+        "section": "Como a TOGETHER pode apoiar"
+      }
+    },
+    "dpo-e-inteligencia-artificial": {
+      "destination": "treinamentos",
+      "question": "Seu DPO está preparado para os projetos de IA?",
+      "link": {
+        "mode": "append",
+        "text": "Para preparar quem já atua na função, a TOGETHER oferece mentoria para DPOs e analistas.",
+        "anchor": "mentoria para DPOs e analistas",
+        "section": "Como a TOGETHER apoia"
+      }
+    },
+    "chatgpt-dados-pessoais-governanca-ia": {
+      "destination": "treinamentos",
+      "question": "Sua equipe sabe o que pode colocar no ChatGPT?",
+      "link": {
+        "mode": "append",
+        "text": "A TOGETHER leva essas situações para os treinamentos de LGPD por área.",
+        "anchor": "treinamentos de LGPD por área",
+        "section": "Como a TOGETHER pode apoiar"
+      }
+    },
+    "tarja-em-documentos": {
+      "destination": "treinamentos",
+      "question": "Sua equipe sabe esconder dados antes de enviar um documento?",
+      "link": {
+        "mode": "append",
+        "text": "A TOGETHER coloca esse cuidado em prática nos treinamentos de LGPD por área.",
+        "anchor": "treinamentos de LGPD por área",
+        "section": "Como a TOGETHER pode apoiar o processo"
+      }
+    },
+    "dados-do-datajud-uso-comercial": {
+      "destination": "saas",
+      "question": "Seu produto usa dados de processos judiciais?",
+      "link": {
+        "mode": "append",
+        "text": "A TOGETHER ajuda empresas de software a rever dados, contratos e fornecedores na adequação à LGPD para SaaS.",
+        "anchor": "adequação à LGPD para SaaS",
+        "section": "Como a TOGETHER apoia"
+      }
+    },
+    "cyber-resilience-act": {
+      "destination": "saas",
+      "question": "Seu software é vendido na Europa?",
+      "link": {
+        "mode": "append",
+        "text": "Se você vende software, a TOGETHER conecta produto, contratos e fornecedores na adequação à LGPD para SaaS.",
+        "anchor": "adequação à LGPD para SaaS",
+        "section": "Como a TOGETHER pode apoiar"
+      }
+    },
+    "dsa-e-gdpr": {
+      "destination": "saas",
+      "question": "Sua plataforma atende clientes na Europa?",
+      "link": {
+        "mode": "append",
+        "text": "Se a sua plataforma é um SaaS, veja como a TOGETHER trabalha produto, contratos e fornecedores na adequação de SaaS às normas de privacidade.",
+        "anchor": "adequação de SaaS às normas de privacidade",
+        "section": "Como a TOGETHER pode apoiar a preparação"
+      }
+    },
+    "tokens-de-acesso": {
+      "destination": "saas",
+      "question": "Sabe quais integrações acessam os dados dos seus clientes?",
+      "link": {
+        "mode": "append",
+        "text": "A TOGETHER ajuda a organizar acessos, fornecedores e contratos na adequação à LGPD para SaaS.",
+        "anchor": "adequação à LGPD para SaaS",
+        "section": "Como a TOGETHER pode apoiar"
+      }
+    },
+    "certidoes-judiciais-e-lgpd": {
+      "destination": "escritorios",
+      "question": "Seus clientes precisam de apoio em LGPD na due diligence?",
+      "link": {
+        "mode": "append",
+        "text": "Escritórios que conduzem due diligence podem contar com a TOGETHER em uma parceria para projetos de LGPD.",
+        "anchor": "parceria para projetos de LGPD",
+        "section": "Como a TOGETHER apoia"
+      }
+    },
+    "biometria-de-voz": {
+      "destination": "consultoria",
+      "question": "Vai usar a voz para confirmar quem é o cliente?",
+      "link": {
+        "mode": "wrap",
+        "text": "A TOGETHER pode conduzir consultoria em LGPD para avaliar necessidade, base legal, relatório de impacto quando aplicável, inventário, transparência, retenção, fornecedores e desenho de alternativas para projetos de autenticação por voz.",
+        "anchor": "consultoria em LGPD",
+        "section": "Como a TOGETHER pode apoiar"
+      }
+    },
+    "bdgd-geolocalizacao-setor-eletrico": {
+      "destination": "consultoria",
+      "question": "Sabe quando a localização do cliente vira dado pessoal?",
+      "link": {
+        "mode": "wrap",
+        "text": "A consultoria em LGPD conecta requisitos regulatórios, arquitetura de dados e responsabilidades entre distribuidora, órgão público e fornecedor.",
+        "anchor": "consultoria em LGPD",
+        "section": "Como a TOGETHER pode apoiar"
+      }
+    },
+    "data-centers-dados-confidenciais-epe": {
+      "destination": "consultoria",
+      "question": "Vai enviar dados confidenciais a um órgão público?",
+      "link": {
+        "mode": "wrap",
+        "text": "A consultoria em LGPD ajuda a separar obrigação legal, cláusula contratual e recomendação de segurança, sem bloquear o planejamento energético por falta de critério.",
+        "anchor": "consultoria em LGPD",
+        "section": "Como a TOGETHER apoia"
+      }
+    },
+    "resposta-da-demanda-dados-consumo": {
+      "destination": "consultoria",
+      "question": "Sabe quais dados de consumo identificam o seu cliente?",
+      "link": {
+        "mode": "wrap",
+        "text": "A consultoria em LGPD trata os dados pessoais sem ampliar artificialmente o alcance da lei e conecta privacidade, segurança, jurídico e operação.",
+        "anchor": "consultoria em LGPD",
+        "section": "Como a TOGETHER apoia"
+      }
+    },
+    "sintegre-acessos-cadastros-2027": {
+      "destination": "consultoria",
+      "question": "Sabe quem da sua empresa acessa os sistemas do setor?",
+      "link": {
+        "mode": "wrap",
+        "text": "A consultoria em LGPD pode conectar esse trabalho ao inventário de dados e à gestão de terceiros.",
+        "anchor": "consultoria em LGPD",
+        "section": "Como a TOGETHER pode apoiar"
+      }
+    },
+    "contestacao-pix-dados-provas-med": {
+      "destination": "consultoria",
+      "question": "Sua equipe sabe quais dados enviar em uma contestação?",
+      "link": {
+        "mode": "wrap",
+        "text": "A consultoria em LGPD conecta as exigências do MED à operação de atendimento, fraude, segurança, jurídico e produto, com decisões registradas e proporcionais.",
+        "anchor": "consultoria em LGPD",
+        "section": "Como a TOGETHER pode apoiar"
+      }
+    },
+    "fraude-no-pix-revisao-marcacoes-dict": {
+      "destination": "consultoria",
+      "question": "Sua instituição registra bem cada decisão sobre fraude?",
+      "link": {
+        "mode": "wrap",
+        "text": "A consultoria em LGPD conecta a análise antifraude aos princípios de necessidade, qualidade, transparência, segurança e atendimento dos direitos aplicáveis.",
+        "anchor": "consultoria em LGPD",
+        "section": "Como a TOGETHER pode apoiar"
+      }
+    },
+    "scr-para-securitizadoras-e-fidc": {
+      "destination": "consultoria",
+      "question": "Sabe quais dados de clientes a sua operação envia ao SCR?",
+      "link": {
+        "mode": "wrap",
+        "text": "A consultoria em LGPD ajuda a separar obrigação regulatória, base legal, autorização de consulta, retenção, segurança e direitos dos titulares.",
+        "anchor": "consultoria em LGPD",
+        "section": "Como a TOGETHER pode apoiar"
+      }
+    },
+    "seguro-conectado-e-lgpd": {
+      "destination": "consultoria",
+      "question": "Sua seguradora explica como os dados mudam o preço?",
+      "link": {
+        "mode": "wrap",
+        "text": "A TOGETHER apoia seguro conectado e LGPD com consultoria em LGPD voltada a produtos digitais de seguros: inventário de telemetria, análise de bases legais, revisão de transparência pré-contratual, avaliação de decisões automatizadas, matriz de fornecedores, retenção, resposta a titulares e preparação de evidências para áreas jurídica, produto, dados e segurança.",
+        "anchor": "consultoria em LGPD",
+        "section": "Como a TOGETHER pode apoiar"
+      }
+    },
+    "privacidade-faturamento-eletronico": {
+      "destination": "consultoria",
+      "question": "Vai trocar de plataforma de faturamento?",
+      "link": {
+        "mode": "wrap",
+        "text": "A TOGETHER realiza consultoria em LGPD para mapear dados, avaliar fornecedores, revisar contratos, organizar retenção e definir controles de acesso em projetos de faturamento eletrônico.",
+        "anchor": "consultoria em LGPD",
+        "section": "Como a TOGETHER pode apoiar"
+      }
+    },
+    "terceiros-em-sistemas-ot": {
+      "destination": "consultoria",
+      "question": "Sabe quais fornecedores acessam os seus sistemas?",
+      "link": {
+        "mode": "wrap",
+        "text": "A consultoria em LGPD trabalha em conjunto com engenharia, segurança OT, continuidade, compras e jurídico; não substitui essas especialidades nem promete eliminar incidentes.",
+        "anchor": "consultoria em LGPD",
+        "section": "Como a TOGETHER apoia a governança"
+      }
+    },
+    "memorizacao-em-modelos-de-ia": {
+      "destination": "consultoria",
+      "question": "Sabe o que cobrar do fornecedor de IA antes de contratar?",
+      "link": {
+        "mode": "wrap",
+        "text": "Na consultoria em LGPD, a TOGETHER começa pelo mapeamento de dados.",
+        "anchor": "consultoria em LGPD",
+        "section": "Conclusão"
+      }
+    },
+    "web-scraping-ia": {
+      "destination": "consultoria",
+      "question": "Sua IA usa dados tirados da internet?",
+      "link": {
+        "mode": "wrap",
+        "text": "A TOGETHER apoia empresas na revisão de projetos de dados e IA com consultoria em LGPD voltada a bases públicas, testes de interesse legítimo, minimização e documentação de risco.",
+        "anchor": "consultoria em LGPD",
+        "section": "Como a TOGETHER pode apoiar"
+      }
+    },
+    "falhas-em-implantes-cirurgicos": {
+      "destination": "consultoria",
+      "question": "Seu hospital sabe quais dados do paciente informar em cada caso?",
+      "link": {
+        "mode": "wrap",
+        "text": "A consultoria em LGPD da TOGETHER começa pelo mapeamento de dados, que acompanha o caminho das informações da origem até quem as recebe.",
+        "anchor": "consultoria em LGPD",
+        "section": "Conclusão"
+      }
+    },
+    "passkeys-protecao-phishing": {
+      "destination": "consultoria",
+      "question": "Sabe quais acessos proteger primeiro?",
+      "link": {
+        "mode": "wrap",
+        "text": "A TOGETHER pode apoiar o projeto com consultoria em LGPD para mapear dados de autenticação, fornecedores, retenção, transparência e riscos aos titulares.",
+        "anchor": "consultoria em LGPD",
+        "section": "Como a TOGETHER pode apoiar"
+      }
+    },
+    "caso-claro-serasa-anpd-compartilhamento-dados": {
+      "destination": "consultoria",
+      "question": "Sabe com quem a sua empresa compartilha dados?",
+      "link": {
+        "mode": "append",
+        "text": "A TOGETHER ajuda a mapear compartilhamentos e a rever contratos na consultoria de adequação à LGPD.",
+        "anchor": "consultoria de adequação à LGPD",
+        "section": "Governança de dados é rotina, não reação à fiscalização"
+      }
+    },
+    "lgpd-na-pratica-combate-as-fake-news": {
+      "destination": "consultoria",
+      "question": "Sua empresa sabe quando pode apagar um dado?",
+      "link": {
+        "mode": "append",
+        "text": "A TOGETHER ajuda a definir quando guardar ou apagar dados na consultoria de adequação à LGPD.",
+        "anchor": "consultoria de adequação à LGPD",
+        "section": "Último parágrafo"
+      }
+    },
+    "autenticacao-de-chamadas": {
+      "destination": "consultoria",
+      "question": "Sabe quais dados de clientes a sua operadora recebe?",
+      "link": {
+        "mode": "wrap",
+        "text": "A consultoria em LGPD da TOGETHER começa pelo mapeamento de dados para identificar essas equipes e os fornecedores que recebem os registros.",
+        "anchor": "consultoria em LGPD",
+        "section": "Conclusão"
+      }
+    },
+    "transferencia-internacional-dados-shein-fornecedores": {
+      "destination": "consultoria",
+      "question": "Sabe em que países estão os dados da sua empresa?",
+      "link": {
+        "mode": "append",
+        "text": "A TOGETHER ajuda a mapear compartilhamentos e a rever contratos na consultoria de adequação à LGPD.",
+        "anchor": "consultoria de adequação à LGPD",
+        "section": "Como a TOGETHER pode apoiar"
+      }
+    },
+    "neurodados": {
+      "destination": "consultoria",
+      "question": "Vai testar uma tecnologia que mede o cérebro?",
+      "link": {
+        "mode": "wrap",
+        "text": "A consultoria em LGPD conecta finalidade, classificação das informações e análise contratual, ajudando a transformar dúvidas sobre a tecnologia em perguntas verificáveis e responsabilidades documentadas.",
+        "anchor": "consultoria em LGPD",
+        "section": "Como a TOGETHER pode apoiar a avaliação"
+      }
+    },
+    "oculos-inteligentes-no-trabalho": {
+      "destination": "consultoria",
+      "question": "Vai testar óculos inteligentes na operação?",
+      "link": {
+        "mode": "wrap",
+        "text": "A consultoria em LGPD pode mapear fluxos, comparar necessidade, revisar contratos, desenhar transparência, definir retenção, avaliar transferências e integrar segurança, RH e operação em um plano executável.",
+        "anchor": "consultoria em LGPD",
+        "section": "Como a TOGETHER pode apoiar"
+      }
+    },
+    "blockchain-e-lgpd": {
+      "destination": "consultoria",
+      "question": "Seu projeto guarda dados que não podem ser apagados?",
+      "link": {
+        "mode": "wrap",
+        "text": "A TOGETHER oferece consultoria em LGPD para revisar finalidade, fluxo de dados, papéis, arquitetura on-chain e off-chain, contratos, transferências e RIPD.",
+        "anchor": "consultoria em LGPD",
+        "section": "Como a TOGETHER pode apoiar projetos de blockchain e LGPD"
+      }
+    },
+    "geolocalizacao-sensivel-kochava-lgpd": {
+      "destination": "consultoria",
+      "question": "Sabe quem recebe a localização dos seus usuários?",
+      "link": {
+        "mode": "append",
+        "text": "A TOGETHER ajuda a identificar quem recebe esses dados na consultoria de adequação à LGPD.",
+        "anchor": "consultoria de adequação à LGPD",
+        "section": "Como a TOGETHER pode apoiar"
+      }
+    },
+    "mapa-instagram-localizacao-exata-lgpd": {
+      "destination": "consultoria",
+      "question": "Seu aplicativo usa a localização das pessoas?",
+      "link": {
+        "mode": "append",
+        "text": "A TOGETHER ajuda a mapear onde a localização é usada e com quem é compartilhada na consultoria de adequação à LGPD.",
+        "anchor": "consultoria de adequação à LGPD",
+        "section": "Como a TOGETHER pode apoiar"
+      }
+    },
+    "biometria-maternidade-lgpd-hospitais": {
+      "destination": "consultoria",
+      "question": "Sua maternidade vai usar biometria?",
+      "link": {
+        "mode": "append",
+        "text": "A TOGETHER ajuda a avaliar riscos e alternativas antes da coleta na consultoria de adequação à LGPD.",
+        "anchor": "consultoria de adequação à LGPD",
+        "section": "Como a TOGETHER pode apoiar"
+      }
+    },
+    "data-brokers": {
+      "destination": "consultoria",
+      "question": "Sabe de onde vieram os contatos da sua lista?",
+      "link": {
+        "mode": "wrap",
+        "text": "A TOGETHER pode apoiar a avaliação de data brokers por meio de consultoria em LGPD, organizando o mapeamento dos fornecedores, a análise de finalidades e a revisão contratual.",
+        "anchor": "consultoria em LGPD",
+        "section": "Como a TOGETHER pode apoiar essa revisão"
+      }
+    },
+    "portabilidade-nos-mercados-digitais": {
+      "destination": "consultoria",
+      "question": "Sabe quais dados são da sua loja e quais são dos clientes?",
+      "link": {
+        "mode": "wrap",
+        "text": "A consultoria em LGPD da TOGETHER começa pelo mapeamento dos dados.",
+        "anchor": "consultoria em LGPD",
+        "section": "Conclusão"
+      }
+    },
+    "precos-personalizados": {
+      "destination": "consultoria",
+      "question": "Seus preços mudam conforme o perfil do cliente?",
+      "link": {
+        "mode": "wrap",
+        "text": "A TOGETHER pode apoiar o inventário de sinais, a revisão de fornecedores e a construção dos critérios de avaliação por meio de consultoria em LGPD.",
+        "anchor": "consultoria em LGPD",
+        "section": "Como a TOGETHER pode apoiar essa decisão"
+      }
+    },
+    "publicidade-programatica": {
+      "destination": "consultoria",
+      "question": "Sabe quem recebe os dados das suas campanhas?",
+      "link": {
+        "mode": "wrap",
+        "text": "Na consultoria em LGPD, a TOGETHER apoia a revisão de processos, fornecedores e informações oferecidas às pessoas.",
+        "anchor": "consultoria em LGPD",
+        "section": "Como a TOGETHER pode ajudar"
+      }
+    },
+    "rastreamento-de-e-mails": {
+      "destination": "consultoria",
+      "question": "Sabe o que os seus e-mails coletam de quem abre?",
+      "link": {
+        "mode": "wrap",
+        "text": "A TOGETHER pode estruturar a revisão do rastreamento de e-mails por meio de consultoria em LGPD, relacionando campanhas, fornecedores e operações de tratamento.",
+        "anchor": "consultoria em LGPD",
+        "section": "Como a TOGETHER pode apoiar essa revisão"
+      }
+    },
+    "marco-civil-2026-regras-plataformas-fraudes-privacidade": {
+      "destination": "dpo",
+      "question": "Sua plataforma está pronta para as novas regras?",
+      "link": {
+        "mode": "wrap",
+        "text": "A TOGETHER apoia empresas nessa jornada com uma abordagem prática, flexível e contínua de privacidade, governança regulatória e DPO as a Service.",
+        "anchor": "DPO as a Service",
+        "section": "Conclusão: o Marco Civil atualizado exige governança de plataforma"
+      }
+    },
+    "ficha-tecnica-de-ia": {
+      "destination": "dpo",
+      "question": "Sabe quais sistemas de IA a sua empresa usa?",
+      "link": {
+        "mode": "wrap",
+        "text": "Com DPO as a Service, a empresa também pode acompanhar responsáveis, incidentes, solicitações de titulares e revisões periódicas sem deixar o registro isolado da operação.",
+        "anchor": "DPO as a Service",
+        "section": "Como a TOGETHER pode apoiar"
+      }
+    },
+    "dados-de-pessoas-falecidas": {
+      "destination": "dpo",
+      "question": "Sua equipe sabe responder a um pedido da família?",
+      "link": {
+        "mode": "wrap",
+        "text": "No modelo de DPO as a Service, a TOGETHER pode orientar casos concretos, apoiar decisões de acesso ou retenção, interagir com jurídico e áreas operacionais, acompanhar incidentes e manter evidências.",
+        "anchor": "DPO as a Service",
+        "section": "Como a TOGETHER pode apoiar"
+      }
+    },
+    "aviso-de-indisponibilidade": {
+      "destination": "dpo",
+      "question": "Sua empresa sabe o que avisar ao cliente quando o sistema cai?",
+      "link": {
+        "mode": "wrap",
+        "text": "Com o DPO as a Service da TOGETHER, a equipe pode recorrer ao encarregado de proteção de dados para definir quais informações pedir ao cliente nesse canal.",
+        "anchor": "DPO as a Service",
+        "section": "Conclusão"
+      }
+    },
+    "anpd-pnud-incidentes-seguranca-mapeamento-regulatorio": {
+      "destination": "dpo",
+      "question": "Sua empresa registra bem os incidentes?",
+      "link": {
+        "mode": "append",
+        "text": "A TOGETHER ajuda a avaliar e a registrar incidentes com o DPO as a Service.",
+        "anchor": "DPO as a Service",
+        "section": "Como a TOGETHER enxerga esse movimento"
+      }
+    },
+    "anpd-se-reorganiza-lgpd-eca-digital": {
+      "destination": "dpo",
+      "question": "Quer ajuda para acompanhar o que muda na ANPD?",
+      "link": {
+        "mode": "append",
+        "text": "A TOGETHER acompanha as mudanças nas regras com o DPO as a Service.",
+        "anchor": "DPO as a Service",
+        "section": "Como a TOGETHER enxerga esse movimento"
+      }
+    },
+    "agenda-regulatoria-anpd-2027": {
+      "destination": "dpo",
+      "question": "Quer saber o que muda nas regras em 2027?",
+      "link": {
+        "mode": "wrap",
+        "text": "Com DPO as a Service, o acompanhamento pode continuar após o envio.",
+        "anchor": "DPO as a Service",
+        "section": "Como a TOGETHER pode apoiar a participação e o acompanhamento"
+      }
+    },
+    "consulta-publica-da-anpd-fiscalizacao": {
+      "destination": "dpo",
+      "question": "Quer acompanhar as mudanças da ANPD sem perder prazos?",
+      "link": {
+        "mode": "wrap",
+        "text": "Com DPO as a Service, a empresa também pode manter acompanhamento depois do envio.",
+        "anchor": "DPO as a Service",
+        "section": "Como a TOGETHER pode apoiar"
+      }
+    },
+    "historico-de-operacoes-de-credito": {
+      "destination": "dpo",
+      "question": "Seu cliente consegue ver o histórico do crédito?",
+      "link": {
+        "mode": "wrap",
+        "text": "Com o DPO as a Service, serviço de apoio contínuo de um responsável por proteção de dados, a instituição pode revisar as permissões e orientar quem responde às reclamações.",
+        "anchor": "DPO as a Service",
+        "section": "Conclusão"
+      }
+    },
+    "sigilo-telematico-julgamento-stf": {
+      "destination": "dpo",
+      "question": "Sua empresa sabe responder a um pedido de dados da Justiça?",
+      "link": {
+        "mode": "retarget",
+        "text": "Com DPO as a Service e gestão contínua, a empresa pode manter o inventário, testar o fluxo, orientar áreas e registrar decisões enquanto acompanha o Tema 1474.",
+        "anchor": "DPO as a Service e gestão contínua",
+        "section": "Como a TOGETHER pode apoiar"
+      }
+    },
+    "vazamento-dados-cemig-incidente-seguranca-lgpd": {
+      "destination": "dpo",
+      "question": "Sua empresa sabe quem avisar em um incidente?",
+      "link": {
+        "mode": "wrap",
+        "text": "Se sua empresa precisa revisar a prontidão para incidentes, estruturar um plano de resposta ou contar com apoio contínuo de DPO as a Service, a TOGETHER pode ajudar com uma abordagem prática e proporcional ao seu contexto.",
+        "anchor": "DPO as a Service",
+        "section": "Como a TOGETHER pode apoiar"
+      }
+    },
+    "prefeitura-de-feira-de-santana-viola-a-lgpd": {
+      "destination": "dpo",
+      "question": "Sua prefeitura sabe proteger dados de saúde?",
+      "link": {
+        "mode": "append",
+        "text": "A TOGETHER apoia a rotina de proteção de dados com o DPO as a Service.",
+        "anchor": "DPO as a Service",
+        "section": "Último parágrafo"
+      }
+    },
+    "deepfakes-lgpd-imagem-pessoal-ia-generativa": {
+      "destination": "treinamentos",
+      "question": "Sua equipe sabe quando pode usar imagens feitas por IA?",
+      "link": {
+        "mode": "append",
+        "text": "A TOGETHER prepara marketing, RH e outras áreas com treinamentos de LGPD por área.",
+        "anchor": "treinamentos de LGPD por área",
+        "section": "Como a TOGETHER pode apoiar"
+      }
+    },
+    "golpes-com-dados-pessoais": {
+      "destination": "treinamentos",
+      "question": "Sua equipe sabe reconhecer um golpe com dados pessoais?",
+      "link": {
+        "mode": "append",
+        "text": "A TOGETHER leva situações reais da rotina para os treinamentos de LGPD por área.",
+        "anchor": "treinamentos de LGPD por área",
+        "section": "Como a TOGETHER apoia"
+      }
+    },
+    "anpd-promove-live-sobre-eca-digital": {
+      "destination": "eca-digital",
+      "question": "Tem dúvida sobre o que o ECA Digital pede?",
+      "link": {
+        "mode": "append",
+        "text": "Para saber o que vale para a sua empresa, conheça a adequação ao ECA Digital da TOGETHER.",
+        "anchor": "adequação ao ECA Digital",
+        "section": "Último parágrafo"
+      }
+    },
+    "atalaia-do-cnj-ia-falsos-positivos": {
+      "destination": "escritorios",
+      "question": "Seus clientes perguntam sobre proteção de dados e IA?",
+      "link": {
+        "mode": "append",
+        "text": "Para escritórios que atendem empresas, a TOGETHER oferece uma parceria em projetos de LGPD: o jurídico fica com o escritório, e a execução, com a nossa equipe.",
+        "anchor": "parceria em projetos de LGPD",
+        "section": "Como a TOGETHER apoia"
       }
     }
   }

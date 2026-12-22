@@ -9,8 +9,12 @@ import serviceLinks from "../content/blog-service-links.json";
  */
 
 type LinkRule = {
-  /** wrap: turn words already in the text into a link. append: add a sentence. */
-  mode: "wrap" | "append";
+  /**
+   * wrap: turn words already in the text into a link.
+   * retarget: the words are a link already, send it to the service page.
+   * append: add a sentence.
+   */
+  mode: "wrap" | "retarget" | "append";
   text: string;
   anchor: string;
   section: string;
@@ -36,6 +40,8 @@ const DEFAULT_CTA = {
 };
 
 const LAST_PARAGRAPH = "Último parágrafo";
+/** Lines that sign the article: the link goes before them. */
+const SIGNATURE = /^(Conteúdo da TOGETHER|Autora?:)/;
 const BLOCK = /<(p|li)\b[^>]*>[\s\S]*?<\/\1>/gi;
 
 const NAMED_ENTITIES: Record<string, string> = {
@@ -68,9 +74,24 @@ function wrapAnchor(block: string, anchor: string, href: string) {
     .join("");
 }
 
+/** Sends the existing link with these words to another page. */
+function retargetAnchor(block: string, anchor: string, href: string) {
+  let done = false;
+  return block.replace(/<a\b[^>]*>([\s\S]*?)<\/a>/gi, (link, inner: string) => {
+    if (done || plainText(inner) !== anchor) return link;
+    done = true;
+    return linkTo(href, inner);
+  });
+}
+
+function isBody(block: RegExpMatchArray) {
+  const text = plainText(block[0]);
+  return text !== "" && !SIGNATURE.test(text);
+}
+
 function sectionEnd(html: string, section: string) {
   if (section === LAST_PARAGRAPH) {
-    const last = [...html.matchAll(BLOCK)].filter((block) => plainText(block[0])).at(-1);
+    const last = [...html.matchAll(BLOCK)].filter(isBody).at(-1);
     return last ? last.index + last[0].length : -1;
   }
 
@@ -80,11 +101,7 @@ function sectionEnd(html: string, section: string) {
 
   const start = headings[current].index + headings[current][0].length;
   const end = headings[current + 1]?.index ?? html.length;
-  const blocks = [...html.slice(start, end).matchAll(BLOCK)].filter((block) => {
-    const text = plainText(block[0]);
-    // The signature line closes the article: the link goes before it.
-    return text && !text.startsWith("Conteúdo da TOGETHER");
-  });
+  const blocks = [...html.slice(start, end).matchAll(BLOCK)].filter(isBody);
   const last = blocks.filter((block) => block[1].toLowerCase() === "p").at(-1);
   return last ? start + last.index + last[0].length : -1;
 }
@@ -107,10 +124,11 @@ export function applyServiceLink(html: string, slug: string) {
 
   const { href } = destinations[article.destination];
 
-  if (rule.mode === "wrap") {
+  if (rule.mode !== "append") {
+    const apply = rule.mode === "wrap" ? wrapAnchor : retargetAnchor;
     const block = [...html.matchAll(BLOCK)].find((item) => plainText(item[0]).includes(rule.text));
     if (!block) return html;
-    return html.slice(0, block.index) + wrapAnchor(block[0], rule.anchor, href) + html.slice(block.index + block[0].length);
+    return html.slice(0, block.index) + apply(block[0], rule.anchor, href) + html.slice(block.index + block[0].length);
   }
 
   const position = sectionEnd(html, rule.section);

@@ -40,7 +40,8 @@ test("every article points to a page that exists", () => {
   for (const [slug, article] of Object.entries(data.articles)) {
     assert.ok(data.destinations[article.destination], slug);
     assert.ok(article.question.endsWith("?"), slug);
-    assert.ok(article.link.text.includes(article.link.anchor), slug);
+    // Articles whose text already leads to the service only change the call to action.
+    if (article.link) assert.ok(article.link.text.includes(article.link.anchor), slug);
   }
 });
 
@@ -59,6 +60,15 @@ test("wrap links the words once and never inside another link", () => {
   assert.match(result, /<a href="\/x">DPO as a Service<\/a>\. Com <strong><a href="\/servicos\/dpo-as-a-service"/);
 });
 
+test("retarget changes only the link with the chosen words", () => {
+  const { applyServiceLink } = load(sample({ mode: "retarget", text: "Conheça o DPO as a Service.", anchor: "DPO as a Service", section: "Apoio" }));
+  const html = '<p>Leia <a href="/outro">outro texto</a>. Conheça o <a href="/blog/antigo" target="_blank">DPO as a Service</a>.</p>';
+  assert.equal(
+    applyServiceLink(html, "artigo"),
+    '<p>Leia <a href="/outro">outro texto</a>. Conheça o <a href="/servicos/dpo-as-a-service" data-blog-service-link>DPO as a Service</a>.</p>',
+  );
+});
+
 test("append puts the sentence at the end of the section, before the signature", () => {
   const { applyServiceLink } = load(sample({ mode: "append", text: "Conheça o DPO as a Service.", anchor: "DPO as a Service", section: "Apoio" }));
   const html = "<h2>Apoio</h2><p>Um.</p><p>Dois.</p><p><small>Conteúdo da TOGETHER.</small></p><h2>Fontes</h2><p>Lei.</p>";
@@ -66,8 +76,14 @@ test("append puts the sentence at the end of the section, before the signature",
   assert.match(result, /<p>Dois\.<\/p>\n<p>Conheça o <a [^>]+>DPO as a Service<\/a>\.<\/p><p><small>/);
 });
 
+test("append in the last paragraph stays before the author line", () => {
+  const { applyServiceLink } = load(sample({ mode: "append", text: "Conheça o DPO as a Service.", anchor: "DPO as a Service", section: "Último parágrafo" }));
+  const result = applyServiceLink("<p>Fim.</p><p>Autora: Fulana, DPO</p><p> </p>", "artigo");
+  assert.match(result, /<p>Fim\.<\/p>\n<p>Conheça o .*<\/p><p>Autora:/);
+});
+
 test("content is kept when the text changed in WordPress", () => {
-  for (const mode of ["wrap", "append"]) {
+  for (const mode of ["wrap", "retarget", "append"]) {
     const { applyServiceLink } = load(sample({ mode, text: "Frase antiga com DPO.", anchor: "DPO", section: "Seção antiga" }));
     assert.equal(applyServiceLink("<h2>Nova</h2><p>Outra frase.</p>", "artigo"), "<h2>Nova</h2><p>Outra frase.</p>");
   }
